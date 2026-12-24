@@ -1,16 +1,16 @@
 {
- "versionCode": 21,
- "versionName": "1.2.15",
- "apk": "https://github.com/ahmedouaddi/mazicni/releases/download/v1.2.15/Mazicni-1.2.15-arm64.apk",
- "sha256": "a421f09a3a0136a20173ed9a1a66d3cc5b29256616199f7e10389594f0d66bf9",
- "apkSize": 22981953,
- "notes": "A song you already resolved starts instantly the next time, a second tap waits for the resolve already running instead of starting another, and the log now times every attempt so a slow step is visible.",
+ "versionCode": 23,
+ "versionName": "1.2.17",
+ "apk": "https://github.com/ahmedouaddi/mazicni/releases/download/v1.2.17/Mazicni-1.2.17-arm64.apk",
+ "sha256": "5368ed2b3c63c495c0f77d445a93a90b20d0ce90e7076c4b4d32ff6a8c6efe4f",
+ "apkSize": 22983513,
+ "notes": "The log now shows what the player does with a stream: how many bytes it reads, the audio format and container it is told, which decoder started, and whether the audio clock moves. Turning the equalizer off takes the filter out of the audio path entirely. mp3 files are encoded correctly now.",
  "patches": [
   {
-   "fromVersionCode": 20,
-   "url": "https://github.com/ahmedouaddi/mazicni/releases/download/v1.2.15/patch-1.2.14-to-1.2.15.bin",
-   "size": 3332974,
-   "sha256": "1f104b0a7ff41836700a9ddb8a966f922d03f591d7a3d597d8703ad8ab9ab944"
+   "fromVersionCode": 21,
+   "url": "https://github.com/ahmedouaddi/mazicni/releases/download/v1.2.17/patch-1.2.15-to-1.2.17.bin",
+   "size": 3336529,
+   "sha256": "1b848b0560d9a092fadad15868321614d3612ce290ba51a6ecde1a4d48f2656b"
   }
  ]
 }
