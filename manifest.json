@@ -1,21 +1,27 @@
 {
-  "versionCode": 4,
-  "versionName": "1.1.0",
-  "apk": "https://github.com/ahmedouaddi/mazicni/releases/download/v1.1.0/Mazicni-1.1.0-arm64.apk",
-  "sha256": "11c600d8aa91cdef2165b15fbe3c89b57a0636035f82974a84081043808b0477",
-  "notes": "Playback fixed, tabs, and songs save to a Mazicni folder in storage.",
+  "versionCode": 5,
+  "versionName": "1.1.1",
+  "apk": "https://github.com/ahmedouaddi/mazicni/releases/download/v1.1.1/Mazicni-1.1.1-arm64.apk",
+  "sha256": "9791d8c744620cc735005895c361418d44d8df2de9d5ceab42e247bd23196db3",
+  "notes": "Mazicni folder setup in the app, created as soon as access is on.",
   "patches": [
     {
+      "fromVersionCode": 4,
+      "url": "https://github.com/ahmedouaddi/mazicni/releases/download/v1.1.1/patch-1.1.0-to-1.1.1.bin",
+      "size": 2935078,
+      "sha256": "6d6f0b49b8611b4339e2f6c44d159f49f4e0f464c83b1771cf9fcddd994fbc7d"
+    },
+    {
       "fromVersionCode": 3,
-      "url": "https://github.com/ahmedouaddi/mazicni/releases/download/v1.1.0/patch-1.0.2-to-1.1.0.bin",
-      "size": 2949232,
-      "sha256": "03a9288f7d22e50591e01ebe50668de74763bf6b00f7834bab0ddbe8f35ec2cb"
+      "url": "https://github.com/ahmedouaddi/mazicni/releases/download/v1.1.1/patch-1.0.2-to-1.1.1.bin",
+      "size": 2949688,
+      "sha256": "a7f5e179dfffe1af235d69716282769a70ad91b7813db1212910c1d67a2eda93"
     },
     {
       "fromVersionCode": 2,
-      "url": "https://github.com/ahmedouaddi/mazicni/releases/download/v1.1.0/patch-1.0.1-to-1.1.0.bin",
-      "size": 2949216,
-      "sha256": "1a125122c05b346a0e14b219777b93b6524cf079c6dfbc003f1c4527cbbf7745"
+      "url": "https://github.com/ahmedouaddi/mazicni/releases/download/v1.1.1/patch-1.0.1-to-1.1.1.bin",
+      "size": 2949490,
+      "sha256": "d272a3ae041be9b40386cc17beed4ff7eb4529bfd23bef540c0c64d1e9e42e72"
     }
   ]
 }
