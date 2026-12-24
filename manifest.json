@@ -1,16 +1,16 @@
 {
- "versionCode": 20,
- "versionName": "1.2.14",
- "apk": "https://github.com/ahmedouaddi/mazicni/releases/download/v1.2.14/Mazicni-1.2.14-arm64.apk",
- "sha256": "216a091e8446387689f118c999386ad5de0672281cff7056389c3429c29972f7",
- "apkSize": 22981241,
- "notes": "The app now keeps a log of everything it does, with the time of each line, and Settings, About, Open the log shows it. Copy log puts all of it on the clipboard in one press. Equalizer changes now take effect the moment you make them.",
+ "versionCode": 21,
+ "versionName": "1.2.15",
+ "apk": "https://github.com/ahmedouaddi/mazicni/releases/download/v1.2.15/Mazicni-1.2.15-arm64.apk",
+ "sha256": "a421f09a3a0136a20173ed9a1a66d3cc5b29256616199f7e10389594f0d66bf9",
+ "apkSize": 22981953,
+ "notes": "A song you already resolved starts instantly the next time, a second tap waits for the resolve already running instead of starting another, and the log now times every attempt so a slow step is visible.",
  "patches": [
   {
-   "fromVersionCode": 19,
-   "url": "https://github.com/ahmedouaddi/mazicni/releases/download/v1.2.14/patch-1.2.13-to-1.2.14.bin",
-   "size": 3441756,
-   "sha256": "318d045b113730f3c6322130f4af717282c4d167e742a4d63b410ea5ec8a69df"
+   "fromVersionCode": 20,
+   "url": "https://github.com/ahmedouaddi/mazicni/releases/download/v1.2.15/patch-1.2.14-to-1.2.15.bin",
+   "size": 3332974,
+   "sha256": "1f104b0a7ff41836700a9ddb8a966f922d03f591d7a3d597d8703ad8ab9ab944"
   }
  ]
 }
