@@ -1,0 +1,21 @@
+{
+  "versionCode": 3,
+  "versionName": "1.0.2",
+  "apk": "https://github.com/ahmedouaddi/mazicni/releases/download/v1.0.2/Mazicni-1.0.2-arm64.apk",
+  "sha256": "1670f566c1f2b6eca37ba5a64fe24d083c339e6b0d6604dfb80a8b6ab5512e3e",
+  "notes": "Smaller updates: only the changed bytes are downloaded.",
+  "patches": [
+    {
+      "fromVersionCode": 1,
+      "url": "https://github.com/ahmedouaddi/mazicni/releases/download/v1.0.2/patch-1.0.0-to-1.0.2.bin",
+      "size": 2926700,
+      "sha256": "aa11b2cf6f3efcee4be9b52aba18d428069d895075bab4f1c937d4474d3c00eb"
+    },
+    {
+      "fromVersionCode": 2,
+      "url": "https://github.com/ahmedouaddi/mazicni/releases/download/v1.0.2/patch-1.0.1-to-1.0.2.bin",
+      "size": 2916459,
+      "sha256": "4d248d4e56816b9dfdb8a11f198ab6aee2fe0815b8ac76b17d4d098d313be230"
+    }
+  ]
+}
