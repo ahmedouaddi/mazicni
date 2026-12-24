@@ -1,16 +1,22 @@
 {
- "versionCode": 13,
- "versionName": "1.2.7",
- "apk": "https://github.com/ahmedouaddi/mazicni/releases/download/v1.2.7/Mazicni-1.2.7-arm64.apk",
- "sha256": "cbfefaff2ae29fdc2175a6838f6ab57ac89d7f602d26b4903c93ebcc558c9f3d",
- "apkSize": 21075292,
- "notes": "About now states the licence: the app is GPL-3.0 and its source is in the repository, with the licence text alongside it.",
+ "versionCode": 14,
+ "versionName": "1.2.8",
+ "apk": "https://github.com/ahmedouaddi/mazicni/releases/download/v1.2.8/Mazicni-1.2.8-arm64.apk",
+ "sha256": "f7abab9ba39b4bed860819ccd13927ef6f3a84daf180ccc65fee8455a2f1049b",
+ "apkSize": 21076168,
+ "notes": "Results per search now stores the number you pick instead of its position in the list, so ten stays ten and the search asks for ten. The same defect was affecting fades, the sleep timer and the fade between songs. Settings is five entries that each open their own screen: General, Playback, Download, Updates, About.",
  "patches": [
   {
+   "fromVersionCode": 13,
+   "url": "https://raw.githubusercontent.com/ahmedouaddi/mazicni/main/dist/patch-1.2.7-to-1.2.8.bin",
+   "size": 2947821,
+   "sha256": "e4f8f0088d004deee94aae83b493a6e196df0db2759171c8fdc658848ccde3b2"
+  },
+  {
    "fromVersionCode": 12,
-   "url": "https://raw.githubusercontent.com/ahmedouaddi/mazicni/main/dist/patch-1.2.6-to-1.2.7.bin",
-   "size": 2898495,
-   "sha256": "8456d95854b895dd5e803c6b489034d975abafb52da13c05909b89edc55fc81f"
+   "url": "https://raw.githubusercontent.com/ahmedouaddi/mazicni/main/dist/patch-1.2.6-to-1.2.8.bin",
+   "size": 2958436,
+   "sha256": "b819074ac1f2082f7b58207832e916c7309fa8e6c3d660dd636126a8b056e109"
   }
  ]
 }
