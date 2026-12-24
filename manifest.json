@@ -1,16 +1,16 @@
 {
- "versionCode": 23,
- "versionName": "1.2.17",
- "apk": "https://github.com/ahmedouaddi/mazicni/releases/download/v1.2.17/Mazicni-1.2.17-arm64.apk",
- "sha256": "5368ed2b3c63c495c0f77d445a93a90b20d0ce90e7076c4b4d32ff6a8c6efe4f",
- "apkSize": 22983513,
- "notes": "The log now shows what the player does with a stream: how many bytes it reads, the audio format and container it is told, which decoder started, and whether the audio clock moves. Turning the equalizer off takes the filter out of the audio path entirely. mp3 files are encoded correctly now.",
+ "versionCode": 24,
+ "versionName": "1.2.18",
+ "apk": "https://github.com/ahmedouaddi/mazicni/releases/download/v1.2.18/Mazicni-1.2.18-arm64.apk",
+ "sha256": "39215db7a0ed42bd4ce49303159d7704f14c4453fd457de29740fb4449de95a5",
+ "apkSize": 22984361,
+ "notes": "The log now names who asked for every play and every download, so nothing the app does can look like your own tap. Starts are faster: the audio address is resolved in far fewer steps, the app says when it is getting the audio ready, and a download falls back through formats instead of failing.",
  "patches": [
   {
-   "fromVersionCode": 21,
-   "url": "https://github.com/ahmedouaddi/mazicni/releases/download/v1.2.17/patch-1.2.15-to-1.2.17.bin",
-   "size": 3336529,
-   "sha256": "1b848b0560d9a092fadad15868321614d3612ce290ba51a6ecde1a4d48f2656b"
+   "fromVersionCode": 23,
+   "url": "https://github.com/ahmedouaddi/mazicni/releases/download/v1.2.18/patch-1.2.17-to-1.2.18.bin",
+   "size": 4853815,
+   "sha256": "efbc1c767d1e9716703e98ac6ad9ea9b8f0e2f605425ab6812a854ac3e489e72"
   }
  ]
 }
