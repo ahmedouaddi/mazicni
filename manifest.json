@@ -1,22 +1,22 @@
 {
- "versionCode": 11,
- "versionName": "1.2.5",
- "apk": "https://github.com/ahmedouaddi/mazicni/releases/download/v1.2.5/Mazicni-1.2.5-arm64.apk",
- "sha256": "57ffb0beca34dc44d77db085768508d7f21a20082da294d30f70a1718ba6c71a",
- "apkSize": 21072120,
- "notes": "Search is fixed: the app no longer downloads a new YouTube engine every day at start, which could hang and leave search refusing to run. File type: m4a, mp3 or webm, chosen in Settings under Downloads, with mp3 encoded on the phone by the LAME encoder inside the app.",
+ "versionCode": 12,
+ "versionName": "1.2.6",
+ "apk": "https://github.com/ahmedouaddi/mazicni/releases/download/v1.2.6/Mazicni-1.2.6-arm64.apk",
+ "sha256": "4e15bf64482b476382f821dcf433687be27e0bc49e4c452482767448d0dac291",
+ "apkSize": 21074924,
+ "notes": "Search returns the number of results you ask for again. Streaming plays now: the stream check was running on the main thread, which Android forbids, so every play fell back to a download. The bottom bar only shows while something is playing. Settings is five sections: General, Playback, Download, Updates, About, and About now carries privacy, help and what the app uses.",
  "patches": [
   {
-   "fromVersionCode": 10,
-   "url": "https://github.com/ahmedouaddi/mazicni/releases/download/v1.2.5/patch-1.2.4-to-1.2.5.bin",
-   "size": 3081552,
-   "sha256": "43d637f2569cbc7d2f8363839948a173eaa127154bfc11fef0b925ec8f911043"
+   "fromVersionCode": 11,
+   "url": "https://raw.githubusercontent.com/ahmedouaddi/mazicni/main/dist/patch-1.2.5-to-1.2.6.bin",
+   "size": 2942199,
+   "sha256": "68c5166646cc4e92e1ddacc8e227421b93903eeb47c768c03d62b4a7cbfd32fa"
   },
   {
-   "fromVersionCode": 9,
-   "url": "https://raw.githubusercontent.com/ahmedouaddi/mazicni/main/dist/patch-1.2.3-to-1.2.5.bin",
-   "size": 3082494,
-   "sha256": "005cd0a4f44cdcb3656d7799a20c9697d5fa07191b6f449fc284f45f43f05a76"
+   "fromVersionCode": 10,
+   "url": "https://raw.githubusercontent.com/ahmedouaddi/mazicni/main/dist/patch-1.2.4-to-1.2.6.bin",
+   "size": 3083318,
+   "sha256": "881a1f30d3d30eaee9d2a7b50fd31214625ea8b5b89400a1feb463ff3963a0a6"
   }
  ]
 }
