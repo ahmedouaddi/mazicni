@@ -1,16 +1,16 @@
 {
- "versionCode": 19,
- "versionName": "1.2.13",
- "apk": "https://github.com/ahmedouaddi/mazicni/releases/download/v1.2.13/Mazicni-1.2.13-arm64.apk",
- "sha256": "180658ea6952000866a136de1c542cac16500c8cfd5d9f793273df66c02fd4b2",
- "apkSize": 22975301,
- "notes": "The equalizer is now the app's own filter chain inside the player, seven bands and five presets, instead of asking the phone for one. Flat leaves the sound untouched; moving a band changes it.",
+ "versionCode": 20,
+ "versionName": "1.2.14",
+ "apk": "https://github.com/ahmedouaddi/mazicni/releases/download/v1.2.14/Mazicni-1.2.14-arm64.apk",
+ "sha256": "216a091e8446387689f118c999386ad5de0672281cff7056389c3429c29972f7",
+ "apkSize": 22981241,
+ "notes": "The app now keeps a log of everything it does, with the time of each line, and Settings, About, Open the log shows it. Copy log puts all of it on the clipboard in one press. Equalizer changes now take effect the moment you make them.",
  "patches": [
   {
-   "fromVersionCode": 18,
-   "url": "https://github.com/ahmedouaddi/mazicni/releases/download/v1.2.13/patch-1.2.12-to-1.2.13.bin",
-   "size": 4842766,
-   "sha256": "46e85449492f2e1c5acd8a458d380dd3e86f728e0b71075877497941319f82f3"
+   "fromVersionCode": 19,
+   "url": "https://github.com/ahmedouaddi/mazicni/releases/download/v1.2.14/patch-1.2.13-to-1.2.14.bin",
+   "size": 3441756,
+   "sha256": "318d045b113730f3c6322130f4af717282c4d167e742a4d63b410ea5ec8a69df"
   }
  ]
 }
