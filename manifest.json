@@ -1,28 +1,28 @@
 {
- "versionCode": 17,
- "versionName": "1.2.11",
- "apk": "https://github.com/ahmedouaddi/mazicni/releases/download/v1.2.11/Mazicni-1.2.11-arm64.apk",
- "sha256": "ce7e56620e1f3e85fb169ebbe23d9503762478623d5e524145d9588ef4669da6",
- "apkSize": 21077860,
- "notes": "The build numbers are gone from the screen. When there is nothing to install, Updates says it is up to date and nothing else. The version shown in the app is the readable one.",
+ "versionCode": 18,
+ "versionName": "1.2.12",
+ "apk": "https://github.com/ahmedouaddi/mazicni/releases/download/v1.2.12/Mazicni-1.2.12-arm64.apk",
+ "sha256": "3c47bf04ee744580fb6a601c86dd91672231a13201f4f0ea66f5a1dc88166a57",
+ "apkSize": 22974561,
+ "notes": "New player engine inside the app, so direct play no longer depends on what the phone supports. Nothing is downloaded unless you ask for it: if a stream will not play, the app says so and Download stays your choice.",
  "patches": [
   {
+   "fromVersionCode": 17,
+   "url": "https://raw.githubusercontent.com/ahmedouaddi/mazicni/main/dist/patch-1.2.11-to-1.2.12.bin",
+   "size": 4854629,
+   "sha256": "9a646bf16ad15be4218b32eaf09f76ae207efb4581fbdd06d6e2d95f5c374a78"
+  },
+  {
    "fromVersionCode": 16,
-   "url": "https://raw.githubusercontent.com/ahmedouaddi/mazicni/main/dist/patch-1.2.10-to-1.2.11.bin",
-   "size": 2919471,
-   "sha256": "0e32867eac6f67a1edcff0b88821839d3edd46279c6d42bcf4524b012a1c4798"
+   "url": "https://raw.githubusercontent.com/ahmedouaddi/mazicni/main/dist/patch-1.2.10-to-1.2.12.bin",
+   "size": 4854694,
+   "sha256": "4b8f76b00c1eb53351cd695e09c959317bc0fc100a31bc9ceeeadd0abd788e34"
   },
   {
    "fromVersionCode": 15,
-   "url": "https://raw.githubusercontent.com/ahmedouaddi/mazicni/main/dist/patch-1.2.9-to-1.2.11.bin",
-   "size": 2956583,
-   "sha256": "5f25fe22f2c7eade76e6d05d2bfd32fc88772d7fbf1563284b08ffd977280496"
-  },
-  {
-   "fromVersionCode": 14,
-   "url": "https://raw.githubusercontent.com/ahmedouaddi/mazicni/main/dist/patch-1.2.8-to-1.2.11.bin",
-   "size": 2966814,
-   "sha256": "e1f02d367cebb0ca35fd0db0b9cfb260287c2390e5e499ff02f811e4a9e89365"
+   "url": "https://raw.githubusercontent.com/ahmedouaddi/mazicni/main/dist/patch-1.2.9-to-1.2.12.bin",
+   "size": 4854751,
+   "sha256": "1b913ef1761b0ff97da3eb18a03836b5edd5a4bedde8c1776892f84139cb53cf"
   }
  ]
 }
