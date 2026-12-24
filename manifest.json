@@ -1,21 +1,22 @@
 {
- "versionCode": 9,
- "versionName": "1.2.3",
- "apk": "https://github.com/ahmedouaddi/mazicni/releases/download/v1.2.3/Mazicni-1.2.3-arm64.apk",
- "sha256": "cb091bf38c13c76d911af4aa80edd7ce080c38474e06f6970f93ff12fd6cc14d",
- "notes": "A real crossfade: the next song starts while this one is still playing. Sleep timer: type the minutes, 0 turns it off. Playback speed: half, three quarters, normal, one and a quarter, one and a half, double. Equalizer bands: a slider for every band your phone has, spoken as you move it, with a reset button.",
+ "versionCode": 10,
+ "versionName": "1.2.4",
+ "apk": "https://github.com/ahmedouaddi/mazicni/releases/download/v1.2.4/Mazicni-1.2.4-arm64.apk",
+ "sha256": "7bded186d00262d21a1fe5c8d0e30b05073b4099c3b129c5daafa58e7f9de4f2",
+ "apkSize": 20945315,
+ "notes": "Settings is one screen in sections: Search, Downloads, Playback, Sound, App. Every value is a picker of spoken choices, and anything numeric ends with Custom. Sleep timer sits in Playback with Off, 15, 30, 45, 60, 90 and 120 minutes. Updates ask first: the dialog shows the version, what changed and the download size, with Download and Not now, and the percentage shows while it downloads.",
  "patches": [
   {
-   "fromVersionCode": 8,
-   "url": "https://github.com/ahmedouaddi/mazicni/releases/download/v1.2.3/patch-1.2.2-to-1.2.3.bin",
-   "size": 2963574,
-   "sha256": "6b6ea03c14e73f64a53f9ab99c4c628a28e3ad4b8bc17a5e77f80d64d31f175a"
+   "fromVersionCode": 9,
+   "url": "https://github.com/ahmedouaddi/mazicni/releases/download/v1.2.4/patch-1.2.3-to-1.2.4.bin",
+   "size": 2951689,
+   "sha256": "9f5da21c1e9523ed06f2d8195b94881a7c5ec871deb9f47dc7026f052b55191c"
   },
   {
-   "fromVersionCode": 7,
-   "url": "https://raw.githubusercontent.com/ahmedouaddi/mazicni/main/dist/patch-1.2.1-to-1.2.3.bin",
-   "size": 2963993,
-   "sha256": "be37a04c46b0c201d4109a69caaff46d6911fb6f8204689a8976462989800d7a"
+   "fromVersionCode": 8,
+   "url": "https://raw.githubusercontent.com/ahmedouaddi/mazicni/main/dist/patch-1.2.2-to-1.2.4.bin",
+   "size": 2969017,
+   "sha256": "b1b5e62027c30781c706a2e2547a26595fab68a4383ec93ae325d099d59b1231"
   }
  ]
 }
