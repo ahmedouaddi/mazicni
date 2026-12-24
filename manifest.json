@@ -1,22 +1,28 @@
 {
- "versionCode": 15,
- "versionName": "1.2.9",
- "apk": "https://github.com/ahmedouaddi/mazicni/releases/download/v1.2.9/Mazicni-1.2.9-arm64.apk",
- "sha256": "a9201ca67c25754325248520a0d332798dbb6b3ca8702b2925109dbef50c4665",
- "apkSize": 21077004,
- "notes": "Temporary files: the button is called Clear temporary files and says saved music is kept. It cannot run while a download or an update is being written, so it never interrupts a transfer.",
+ "versionCode": 17,
+ "versionName": "1.2.11",
+ "apk": "https://github.com/ahmedouaddi/mazicni/releases/download/v1.2.11/Mazicni-1.2.11-arm64.apk",
+ "sha256": "ce7e56620e1f3e85fb169ebbe23d9503762478623d5e524145d9588ef4669da6",
+ "apkSize": 21077860,
+ "notes": "The build numbers are gone from the screen. When there is nothing to install, Updates says it is up to date and nothing else. The version shown in the app is the readable one.",
  "patches": [
   {
-   "fromVersionCode": 14,
-   "url": "https://raw.githubusercontent.com/ahmedouaddi/mazicni/main/dist/patch-1.2.8-to-1.2.9.bin",
-   "size": 2912592,
-   "sha256": "53a16ab29127d3658351efec6dd8bd997e4e6e309d39761f78e811145995c1f4"
+   "fromVersionCode": 16,
+   "url": "https://raw.githubusercontent.com/ahmedouaddi/mazicni/main/dist/patch-1.2.10-to-1.2.11.bin",
+   "size": 2919471,
+   "sha256": "0e32867eac6f67a1edcff0b88821839d3edd46279c6d42bcf4524b012a1c4798"
   },
   {
-   "fromVersionCode": 13,
-   "url": "https://raw.githubusercontent.com/ahmedouaddi/mazicni/main/dist/patch-1.2.7-to-1.2.9.bin",
-   "size": 2934160,
-   "sha256": "c6c983d942202989ed1327c6c04e2ad33c7e87eb6cdb4ddc84726b64940d7e52"
+   "fromVersionCode": 15,
+   "url": "https://raw.githubusercontent.com/ahmedouaddi/mazicni/main/dist/patch-1.2.9-to-1.2.11.bin",
+   "size": 2956583,
+   "sha256": "5f25fe22f2c7eade76e6d05d2bfd32fc88772d7fbf1563284b08ffd977280496"
+  },
+  {
+   "fromVersionCode": 14,
+   "url": "https://raw.githubusercontent.com/ahmedouaddi/mazicni/main/dist/patch-1.2.8-to-1.2.11.bin",
+   "size": 2966814,
+   "sha256": "e1f02d367cebb0ca35fd0db0b9cfb260287c2390e5e499ff02f811e4a9e89365"
   }
  ]
 }
