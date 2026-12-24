@@ -2,21 +2,21 @@
  "versionCode": 12,
  "versionName": "1.2.6",
  "apk": "https://github.com/ahmedouaddi/mazicni/releases/download/v1.2.6/Mazicni-1.2.6-arm64.apk",
- "sha256": "4e15bf64482b476382f821dcf433687be27e0bc49e4c452482767448d0dac291",
- "apkSize": 21074924,
- "notes": "Search returns the number of results you ask for again. Streaming plays now: the stream check was running on the main thread, which Android forbids, so every play fell back to a download. The bottom bar only shows while something is playing. Settings is five sections: General, Playback, Download, Updates, About, and About now carries privacy, help and what the app uses.",
+ "sha256": "65917ae080421646135d546378e115452ee2056c4c29a85edb5d00c1d287849d",
+ "apkSize": 21075128,
+ "notes": "Search returns the number of results you ask for again. Streaming plays now: the stream check was running on the main thread, which Android forbids, so every play fell back to a download. The bottom bar only shows while something is playing. Settings is five sections: General, Playback, Download, Updates, About, and About carries privacy, help and what the app uses.",
  "patches": [
   {
    "fromVersionCode": 11,
    "url": "https://raw.githubusercontent.com/ahmedouaddi/mazicni/main/dist/patch-1.2.5-to-1.2.6.bin",
-   "size": 2942199,
-   "sha256": "68c5166646cc4e92e1ddacc8e227421b93903eeb47c768c03d62b4a7cbfd32fa"
+   "size": 2958262,
+   "sha256": "15b8f8ee50e9e1773ecaa7f945427be702f0569a639ca4828aa0200d13d2e5c9"
   },
   {
    "fromVersionCode": 10,
    "url": "https://raw.githubusercontent.com/ahmedouaddi/mazicni/main/dist/patch-1.2.4-to-1.2.6.bin",
-   "size": 3083318,
-   "sha256": "881a1f30d3d30eaee9d2a7b50fd31214625ea8b5b89400a1feb463ff3963a0a6"
+   "size": 3083354,
+   "sha256": "75228af194437060ee484c2b2c3fb061a98c21bce2f7fe64e26e8a3e981b61fc"
   }
  ]
 }
