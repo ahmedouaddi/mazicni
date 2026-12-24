@@ -1,15 +1,15 @@
 {
- "versionCode": 6,
- "versionName": "1.2.0",
- "apk": "https://github.com/ahmedouaddi/mazicni/releases/download/v1.2.0/Mazicni-1.2.0-arm64.apk",
- "sha256": "bc3e8513d341973ed2beed001355ac319e0e2cf38a07bbe46194b36a7460d937",
- "notes": "Settings screen with everything a player needs, fades and equalizer, an engine refresh that fixes playback, download progress on each row, and any number of search results.",
+ "versionCode": 8,
+ "versionName": "1.2.2",
+ "apk": "https://github.com/ahmedouaddi/mazicni/releases/download/v1.2.2/Mazicni-1.2.2-arm64.apk",
+ "sha256": "e520cc6aab062e27bd50c26606136dbd78c51753ee6182cc2a943b4e7f3de4e3",
+ "notes": "Library filters: type to filter saved songs, and a sort button for newest, A to Z or longest. Search screen: Results per search and Clear results buttons under the field. Menu: Settings, Check for updates, About. Updates now show the version and what changed before you install.",
  "patches": [
   {
-   "fromVersionCode": 5,
-   "url": "https://github.com/ahmedouaddi/mazicni/releases/download/v1.2.0/patch-1.1.1-to-1.2.0.bin",
-   "size": 2961252,
-   "sha256": "c27ddb0cefb8c762e53aaefd0613b0ca8ec94743e980f099ea8df7622251f481"
+   "fromVersionCode": 7,
+   "url": "https://github.com/ahmedouaddi/mazicni/releases/download/v1.2.2/patch-1.2.1-to-1.2.2.bin",
+   "size": 2951288,
+   "sha256": "e4d295b8a90823cb7c267877389acdf14a8f80cb6755fe39bf97c1df167ecc44"
   }
  ]
 }
