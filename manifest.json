@@ -1,22 +1,22 @@
 {
- "versionCode": 10,
- "versionName": "1.2.4",
- "apk": "https://github.com/ahmedouaddi/mazicni/releases/download/v1.2.4/Mazicni-1.2.4-arm64.apk",
- "sha256": "7bded186d00262d21a1fe5c8d0e30b05073b4099c3b129c5daafa58e7f9de4f2",
- "apkSize": 20945315,
- "notes": "Settings is one screen in sections: Search, Downloads, Playback, Sound, App. Every value is a picker of spoken choices, and anything numeric ends with Custom. Sleep timer sits in Playback with Off, 15, 30, 45, 60, 90 and 120 minutes. Updates ask first: the dialog shows the version, what changed and the download size, with Download and Not now, and the percentage shows while it downloads.",
+ "versionCode": 11,
+ "versionName": "1.2.5",
+ "apk": "https://github.com/ahmedouaddi/mazicni/releases/download/v1.2.5/Mazicni-1.2.5-arm64.apk",
+ "sha256": "57ffb0beca34dc44d77db085768508d7f21a20082da294d30f70a1718ba6c71a",
+ "apkSize": 21072120,
+ "notes": "Search is fixed: the app no longer downloads a new YouTube engine every day at start, which could hang and leave search refusing to run. File type: m4a, mp3 or webm, chosen in Settings under Downloads, with mp3 encoded on the phone by the LAME encoder inside the app.",
  "patches": [
   {
-   "fromVersionCode": 9,
-   "url": "https://github.com/ahmedouaddi/mazicni/releases/download/v1.2.4/patch-1.2.3-to-1.2.4.bin",
-   "size": 2951689,
-   "sha256": "9f5da21c1e9523ed06f2d8195b94881a7c5ec871deb9f47dc7026f052b55191c"
+   "fromVersionCode": 10,
+   "url": "https://github.com/ahmedouaddi/mazicni/releases/download/v1.2.5/patch-1.2.4-to-1.2.5.bin",
+   "size": 3081552,
+   "sha256": "43d637f2569cbc7d2f8363839948a173eaa127154bfc11fef0b925ec8f911043"
   },
   {
-   "fromVersionCode": 8,
-   "url": "https://raw.githubusercontent.com/ahmedouaddi/mazicni/main/dist/patch-1.2.2-to-1.2.4.bin",
-   "size": 2969017,
-   "sha256": "b1b5e62027c30781c706a2e2547a26595fab68a4383ec93ae325d099d59b1231"
+   "fromVersionCode": 9,
+   "url": "https://raw.githubusercontent.com/ahmedouaddi/mazicni/main/dist/patch-1.2.3-to-1.2.5.bin",
+   "size": 3082494,
+   "sha256": "005cd0a4f44cdcb3656d7799a20c9697d5fa07191b6f449fc284f45f43f05a76"
   }
  ]
 }
