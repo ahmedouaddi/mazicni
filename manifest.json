@@ -8,21 +8,9 @@
  "patches": [
   {
    "fromVersionCode": 17,
-   "url": "https://raw.githubusercontent.com/ahmedouaddi/mazicni/main/dist/patch-1.2.11-to-1.2.12.bin",
+   "url": "https://github.com/ahmedouaddi/mazicni/releases/download/v1.2.12/patch-1.2.11-to-1.2.12.bin",
    "size": 4854629,
    "sha256": "9a646bf16ad15be4218b32eaf09f76ae207efb4581fbdd06d6e2d95f5c374a78"
-  },
-  {
-   "fromVersionCode": 16,
-   "url": "https://raw.githubusercontent.com/ahmedouaddi/mazicni/main/dist/patch-1.2.10-to-1.2.12.bin",
-   "size": 4854694,
-   "sha256": "4b8f76b00c1eb53351cd695e09c959317bc0fc100a31bc9ceeeadd0abd788e34"
-  },
-  {
-   "fromVersionCode": 15,
-   "url": "https://raw.githubusercontent.com/ahmedouaddi/mazicni/main/dist/patch-1.2.9-to-1.2.12.bin",
-   "size": 4854751,
-   "sha256": "1b913ef1761b0ff97da3eb18a03836b5edd5a4bedde8c1776892f84139cb53cf"
   }
  ]
 }
