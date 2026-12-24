@@ -12,7 +12,7 @@ Open the releases page:
 
 https://github.com/ahmedouaddi/mazicni/releases
 
-The newest release is at the top. Inside it, take the file named Mazicni-<version>-arm64.apk.
+The newest release is at the top. Inside it, take the file named Mazicni- -arm64.apk.
 
 It needs Android 7 or newer and a 64-bit phone.
 
@@ -27,3 +27,12 @@ The app's source code is not public.
 ## A note on yt-dlp
 
 YouTube changes often. If a search works but a song will not play, open the menu and choose Update the engine; that refreshes yt-dlp inside the app without reinstalling anything.
+
+
+## Licence
+
+Mazicni is free software under the GNU General Public Licence, version 3. The full text is in LICENSE in this repository.
+
+The source of the app is published with each release as mazicni-<version>-source.zip in the repository root: the Java sources, the resources, the Gradle files and the patch tools, with BUILD.md explaining how to build it. The signing key is not published, so a build from that source is unsigned unless you make your own key.
+
+What it bundles: yt-dlp (Unlicense), youtubedl-android (GPL-3.0), LAME (LGPL-2.1) and TAndroidLame (Apache-2.0).
