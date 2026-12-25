@@ -1,8 +1,8 @@
 {
-  "versionCode": 38,
-  "versionName": "2.2.1",
-  "apk": "https://github.com/ahmedouaddi/mazicni/releases/download/v2.2.1/Mazicni-2.2.1-arm64.apk",
-  "sha256": "b73b5a126d3baa3786b79013eb6e652f2fd6688a89d7fb0e855a78863000d559",
-  "notes": "Saved mp3 files are now encoded at the source's own sample rate, so they play at the right speed and pitch. The best-quality stream is now actually chosen. Cached addresses expire sooner after a network change. Tapping the song that is already playing pauses it instead of starting it again.",
+  "versionCode": 39,
+  "versionName": "2.2.2",
+  "apk": "https://github.com/ahmedouaddi/mazicni/releases/download/v2.2.2/Mazicni-2.2.2-arm64.apk",
+  "sha256": "d0e2983f34be6f52e372c1e1ea2b83b798f709137effac17580f7d2b2b640f96",
+  "notes": "Saved mp3 files are encoded at the source's own sample rate, so they play at the right speed and pitch. The best quality stream is now actually chosen, and the file type you set decides the file type. Tapping a different saved song plays it instead of pausing the one that is playing.",
   "patches": []
 }
