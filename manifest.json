@@ -1,9 +1,9 @@
 {
-  "versionCode": 57,
-  "versionName": "2.4.4",
-  "apk": "https://github.com/ahmedouaddi/mazicni/releases/download/v2.4.4/Mazicni-2.4.4-arm64.apk",
-  "apkSize": 6633591,
-  "sha256": "667c42be549498598c0c2e414cd3cf5c46193bca055b99827fe30d8538563864",
-  "notes": "Anything the screen reader already says is no longer also drawn on screen: press back again to quit, playing, deleted and the like are heard only. A failure now appears as a short line at the bottom just above the tabs and clears itself. Home shows no list until a search returns something, and the app opens on its name rather than jumping into the search box.",
+  "versionCode": 58,
+  "versionName": "2.4.5",
+  "apk": "https://github.com/ahmedouaddi/mazicni/releases/download/v2.4.5/Mazicni-2.4.5-arm64.apk",
+  "apkSize": 6634091,
+  "sha256": "b042dcd3147ebdd6226c358cbe68318d5b21c8ac2cf03c4805bd87490a9d8af2",
+  "notes": "The startup sound plays now: it was being asked to play before it had loaded, so it was dropped in silence. The line that said ready, type a song also only appears on Home now, instead of sitting on every tab.",
   "patches": []
 }
