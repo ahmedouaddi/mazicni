@@ -1,9 +1,9 @@
 {
-  "versionCode": 50,
-  "versionName": "2.3.7",
-  "apk": "https://github.com/ahmedouaddi/mazicni/releases/download/v2.3.7/Mazicni-2.3.7-arm64.apk",
-  "apkSize": 6580547,
-  "sha256": "c72eebe99d5c00815d0e86dcccd0c04984b321c2b7eeb0e8b169227e660a395d",
-  "notes": "The Library now holds only finished songs: a playlist folder appears as soon as one of its songs arrives, and nothing in the Library offers a download, because everything there is already on the phone. Unfinished and failed songs stay in the Downloading tab with retry. A downloading playlist shows one status line that stays put and counts 2 of 10, 3 of 10, instead of a line that keeps disappearing, which is what made the screen reader slow. Rows no longer offer actions they cannot perform.",
+  "versionCode": 51,
+  "versionName": "2.3.8",
+  "apk": "https://github.com/ahmedouaddi/mazicni/releases/download/v2.3.8/Mazicni-2.3.8-arm64.apk",
+  "apkSize": 6581547,
+  "sha256": "bdbab2848b0d4c44e2738b3af3b4701a6c0e958bd2d8a3ef1d82dd7927f3cd87",
+  "notes": "Play all inside a folder now stays inside that folder: it plays the folder's songs in the folder's order and leaves you on the folder screen, with one line saying which song is playing, instead of dropping you back among the loose songs in the library. A folder's songs are also listed in the order they arrived, which is the playlist's order.",
   "patches": []
 }
