@@ -1,9 +1,9 @@
 {
-  "versionCode": 49,
-  "versionName": "2.3.6",
-  "apk": "https://github.com/ahmedouaddi/mazicni/releases/download/v2.3.6/Mazicni-2.3.6-arm64.apk",
-  "apkSize": 6581791,
-  "sha256": "89630d6bf02db353034dec59dc852fab2f5ba09ee64ce628417bd13f1d0ca558",
-  "notes": "Tapping a playlist folder no longer closes the app: the folder screen was missing from the app's manifest and is now declared. The screen reader stays responsive while a playlist downloads, because the list is no longer redrawn on every progress update. A playlist with a song YouTube refuses now says how many finished and how many failed, and stays in the Downloading tab with retry on it.",
+  "versionCode": 50,
+  "versionName": "2.3.7",
+  "apk": "https://github.com/ahmedouaddi/mazicni/releases/download/v2.3.7/Mazicni-2.3.7-arm64.apk",
+  "apkSize": 6580547,
+  "sha256": "c72eebe99d5c00815d0e86dcccd0c04984b321c2b7eeb0e8b169227e660a395d",
+  "notes": "The Library now holds only finished songs: a playlist folder appears as soon as one of its songs arrives, and nothing in the Library offers a download, because everything there is already on the phone. Unfinished and failed songs stay in the Downloading tab with retry. A downloading playlist shows one status line that stays put and counts 2 of 10, 3 of 10, instead of a line that keeps disappearing, which is what made the screen reader slow. Rows no longer offer actions they cannot perform.",
   "patches": []
 }
