@@ -1,9 +1,9 @@
 {
-  "versionCode": 47,
-  "versionName": "2.3.4",
-  "apk": "https://github.com/ahmedouaddi/mazicni/releases/download/v2.3.4/Mazicni-2.3.4-arm64.apk",
-  "apkSize": 6572743,
-  "sha256": "9fe629facd4397a0dd0042179b0bce8b1728dc60eca5ea2b9bba11d6d21c9959",
-  "notes": "Pressing download on a playlist no longer closes the app: the question it asks before downloading had a number where it wanted text, and that is fixed. The download then starts and the folder appears in the Downloading tab. Numbers inside messages in Arabic were also missing in two places and are back.",
+  "versionCode": 48,
+  "versionName": "2.3.5",
+  "apk": "https://github.com/ahmedouaddi/mazicni/releases/download/v2.3.5/Mazicni-2.3.5-arm64.apk",
+  "apkSize": 6580955,
+  "sha256": "0b6e65c31bb118bc6b98e3335bf2cf514a9e5be757578c44c9ff87f1cd0dcd8b",
+  "notes": "Unfinished downloads are now saved, so they are still listed after closing the app, with resume and stop on each one. The screen reader no longer repeats downloading as it progresses. Empty tabs say they are empty instead of pretending there is a list. Plus twelve interface fixes: copy link only on real links, the title said once, clear results really clears, the library search speaks its count, the slider says the time, delete says what it means, the folder count no longer speaks English inside other languages, the language list has no number row, an early-stopped search says so, switches stop repeating their state, and a tab the app opens itself puts focus on the list.",
   "patches": []
 }
