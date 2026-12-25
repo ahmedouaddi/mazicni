@@ -1,9 +1,9 @@
 {
-  "versionCode": 54,
-  "versionName": "2.4.1",
-  "apk": "https://github.com/ahmedouaddi/mazicni/releases/download/v2.4.1/Mazicni-2.4.1-arm64.apk",
-  "apkSize": 6587715,
-  "sha256": "40ab433633b3f202351556b4b356ff64a83dc47d7734f1c61a414dbe8a9fe6b0",
-  "notes": "The five tabs now sit at the bottom of the screen and stay there on every screen, including inside a folder, a playlist, the queue and the log, so any tab is reachable from anywhere without pressing back first. The tabs are Home, Downloading, Library, Recently played and Settings, with search on Home. Recently played is its own tab now.",
+  "versionCode": 55,
+  "versionName": "2.4.2",
+  "apk": "https://github.com/ahmedouaddi/mazicni/releases/download/v2.4.2/Mazicni-2.4.2-arm64.apk",
+  "apkSize": 6588723,
+  "sha256": "9f9729559da503e4a678dc928cb7c00197846d6e9de532681237d4b8966f2a4a",
+  "notes": "The five tabs across the bottom now fit the width of the screen, all of them visible at once with no sideways swiping: Home, Downloads, Library, Recent, Settings. The screen reader still says the full name of each one.",
   "patches": []
 }
