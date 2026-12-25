@@ -1,8 +1,8 @@
 {
-  "versionCode": 39,
-  "versionName": "2.2.2",
-  "apk": "https://github.com/ahmedouaddi/mazicni/releases/download/v2.2.2/Mazicni-2.2.2-arm64.apk",
-  "sha256": "d0e2983f34be6f52e372c1e1ea2b83b798f709137effac17580f7d2b2b640f96",
-  "notes": "Saved mp3 files are encoded at the source's own sample rate, so they play at the right speed and pitch. The best quality stream is now actually chosen, and the file type you set decides the file type. Tapping a different saved song plays it instead of pausing the one that is playing.",
+  "versionCode": 40,
+  "versionName": "2.2.3",
+  "apk": "https://github.com/ahmedouaddi/mazicni/releases/download/v2.2.3/Mazicni-2.2.3-arm64.apk",
+  "sha256": "528c9a837efab1259530b499d935003368be4df01bb9417be8649a75796d09f7",
+  "notes": "Search results are kept when you leave the screen and come back, and each tab keeps its own place. Downloads fetch in chunks instead of one long read, and report their speed. One progress count across downloading and converting. A setting for how many songs download at once.",
   "patches": []
 }
