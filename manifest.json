@@ -1,9 +1,9 @@
 {
-  "versionCode": 56,
-  "versionName": "2.4.3",
-  "apk": "https://github.com/ahmedouaddi/mazicni/releases/download/v2.4.3/Mazicni-2.4.3-arm64.apk",
-  "apkSize": 6634227,
-  "sha256": "da9c2a35434dc277528d541939822b179b221f76a20d4d5026035bba67c96164",
-  "notes": "All five tabs work now, from every screen. The app opens on Home with the search box ready. There are sounds now: when the app opens, when a song finishes downloading, when a whole playlist finishes, and when something fails, with a switch in Settings to turn them off. Search runs from the keyboard, the kind of search is one combo box with songs, playlists and artists, and the results count lives in Settings.",
+  "versionCode": 57,
+  "versionName": "2.4.4",
+  "apk": "https://github.com/ahmedouaddi/mazicni/releases/download/v2.4.4/Mazicni-2.4.4-arm64.apk",
+  "apkSize": 6633591,
+  "sha256": "667c42be549498598c0c2e414cd3cf5c46193bca055b99827fe30d8538563864",
+  "notes": "Anything the screen reader already says is no longer also drawn on screen: press back again to quit, playing, deleted and the like are heard only. A failure now appears as a short line at the bottom just above the tabs and clears itself. Home shows no list until a search returns something, and the app opens on its name rather than jumping into the search box.",
   "patches": []
 }
