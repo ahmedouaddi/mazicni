@@ -1,8 +1,8 @@
 {
-  "versionCode": 43,
-  "versionName": "2.3.0",
-  "apk": "https://github.com/ahmedouaddi/mazicni/releases/download/v2.3.0/Mazicni-2.3.0-arm64.apk",
-  "sha256": "e0bad28f64005f01b1bbf43c323a28bc12ba4420e28e0005963298532ed41059",
-  "notes": "Deleting a song now takes its row out of the library straight away, with no restart needed. Playlists download into their own folders, reusing files already on the phone and fetching only what is missing. A new Downloading tab holds everything unfinished, with pause, resume, stop and retry on each item. Every row says what state it is in and has a menu.",
+  "versionCode": 44,
+  "versionName": "2.3.1",
+  "apk": "https://github.com/ahmedouaddi/mazicni/releases/download/v2.3.1/Mazicni-2.3.1-arm64.apk",
+  "sha256": "83e604d918b4e2ff6ef46a9ed56cf32016de15c554e9fe08213b8a0bf5efe248",
+  "notes": "A playlist link pasted into search now opens as a playlist you can download as a folder; before, it was refused. The delete log now says what was really removed. Back on the main screen asks before closing, and a second back closes the app.",
   "patches": []
 }
