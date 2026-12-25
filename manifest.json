@@ -1,16 +1,8 @@
 {
- "versionCode": 24,
- "versionName": "1.2.18",
- "apk": "https://github.com/ahmedouaddi/mazicni/releases/download/v1.2.18/Mazicni-1.2.18-arm64.apk",
- "sha256": "39215db7a0ed42bd4ce49303159d7704f14c4453fd457de29740fb4449de95a5",
- "apkSize": 22984361,
- "notes": "The log now names who asked for every play and every download, so nothing the app does can look like your own tap. Starts are faster: the audio address is resolved in far fewer steps, the app says when it is getting the audio ready, and a download falls back through formats instead of failing.",
- "patches": [
-  {
-   "fromVersionCode": 23,
-   "url": "https://github.com/ahmedouaddi/mazicni/releases/download/v1.2.18/patch-1.2.17-to-1.2.18.bin",
-   "size": 4853815,
-   "sha256": "efbc1c767d1e9716703e98ac6ad9ea9b8f0e2f605425ab6812a854ac3e489e72"
-  }
- ]
+  "versionCode": 37,
+  "versionName": "2.2.0",
+  "apk": "https://github.com/ahmedouaddi/mazicni/releases/download/v2.2.0/Mazicni-2.2.0-arm64.apk",
+  "sha256": "e43bb665ee54a18dc91415b2b7f82ab5193c9c4ce5dd9a5c07aba3a461b827f8",
+  "notes": "YouTube Music only, with a filter for songs, videos, albums, artists and playlists; playlist counts arrive as they are read; a playlist screen with play and download all; playback and download quality; the playing song's real bitrate.",
+  "patches": []
 }
