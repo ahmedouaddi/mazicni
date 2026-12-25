@@ -1,9 +1,9 @@
 {
-  "versionCode": 55,
-  "versionName": "2.4.2",
-  "apk": "https://github.com/ahmedouaddi/mazicni/releases/download/v2.4.2/Mazicni-2.4.2-arm64.apk",
-  "apkSize": 6588723,
-  "sha256": "9f9729559da503e4a678dc928cb7c00197846d6e9de532681237d4b8966f2a4a",
-  "notes": "The five tabs across the bottom now fit the width of the screen, all of them visible at once with no sideways swiping: Home, Downloads, Library, Recent, Settings. The screen reader still says the full name of each one.",
+  "versionCode": 56,
+  "versionName": "2.4.3",
+  "apk": "https://github.com/ahmedouaddi/mazicni/releases/download/v2.4.3/Mazicni-2.4.3-arm64.apk",
+  "apkSize": 6634227,
+  "sha256": "da9c2a35434dc277528d541939822b179b221f76a20d4d5026035bba67c96164",
+  "notes": "All five tabs work now, from every screen. The app opens on Home with the search box ready. There are sounds now: when the app opens, when a song finishes downloading, when a whole playlist finishes, and when something fails, with a switch in Settings to turn them off. Search runs from the keyboard, the kind of search is one combo box with songs, playlists and artists, and the results count lives in Settings.",
   "patches": []
 }
