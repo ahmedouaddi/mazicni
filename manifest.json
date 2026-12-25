@@ -1,9 +1,9 @@
 {
-  "versionCode": 48,
-  "versionName": "2.3.5",
-  "apk": "https://github.com/ahmedouaddi/mazicni/releases/download/v2.3.5/Mazicni-2.3.5-arm64.apk",
-  "apkSize": 6580955,
-  "sha256": "0b6e65c31bb118bc6b98e3335bf2cf514a9e5be757578c44c9ff87f1cd0dcd8b",
-  "notes": "Unfinished downloads are now saved, so they are still listed after closing the app, with resume and stop on each one. The screen reader no longer repeats downloading as it progresses. Empty tabs say they are empty instead of pretending there is a list. Plus twelve interface fixes: copy link only on real links, the title said once, clear results really clears, the library search speaks its count, the slider says the time, delete says what it means, the folder count no longer speaks English inside other languages, the language list has no number row, an early-stopped search says so, switches stop repeating their state, and a tab the app opens itself puts focus on the list.",
+  "versionCode": 49,
+  "versionName": "2.3.6",
+  "apk": "https://github.com/ahmedouaddi/mazicni/releases/download/v2.3.6/Mazicni-2.3.6-arm64.apk",
+  "apkSize": 6581791,
+  "sha256": "89630d6bf02db353034dec59dc852fab2f5ba09ee64ce628417bd13f1d0ca558",
+  "notes": "Tapping a playlist folder no longer closes the app: the folder screen was missing from the app's manifest and is now declared. The screen reader stays responsive while a playlist downloads, because the list is no longer redrawn on every progress update. A playlist with a song YouTube refuses now says how many finished and how many failed, and stays in the Downloading tab with retry on it.",
   "patches": []
 }
