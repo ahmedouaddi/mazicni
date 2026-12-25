@@ -1,9 +1,9 @@
 {
-  "versionCode": 63,
-  "versionName": "2.5.0",
-  "apk": "https://github.com/ahmedouaddi/mazicni/releases/download/v2.5.0/Mazicni-2.5.0-arm64.apk",
-  "apkSize": 6696459,
-  "sha256": "b0f1f923869438fc4c63943045c3e9c2e897a6fe2ae021bc64ecc8253bd8d5af",
-  "notes": "Each tab now says one short thing when it is empty and nothing else: no downloads running, nothing saved yet, nothing played yet. The line telling you to type a song no longer appears on the other tabs. Home's search box and the Search by box are laid out properly, with a Search heading.",
+  "versionCode": 64,
+  "versionName": "2.5.1",
+  "apk": "https://github.com/ahmedouaddi/mazicni/releases/download/v2.5.1/Mazicni-2.5.1-arm64.apk",
+  "apkSize": 6694331,
+  "sha256": "6f1fcb7a2bf01a5fd4418248e5c287009155d07062cb2212b559d99c47f52af7",
+  "notes": "Settings no longer has an up arrow at the top, since it is a tab like the others and you leave it by picking another tab. Sound events now sits right after General, and About stays last. The help text in About now describes the search as it actually works.",
   "patches": []
 }
