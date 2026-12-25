@@ -1,8 +1,8 @@
 {
-  "versionCode": 41,
-  "versionName": "2.2.4",
-  "apk": "https://github.com/ahmedouaddi/mazicni/releases/download/v2.2.4/Mazicni-2.2.4-arm64.apk",
-  "sha256": "781abc0795296ba670961c7163d9bf1dd9c3c67c2d2a453dc74f0f80311578a5",
-  "notes": "The best-quality stream is now actually chosen. A cached audio address is checked before it is used, so a song no longer fails with a refused stream after the address goes stale.",
+  "versionCode": 42,
+  "versionName": "2.2.5",
+  "apk": "https://github.com/ahmedouaddi/mazicni/releases/download/v2.2.5/Mazicni-2.2.5-arm64.apk",
+  "sha256": "f340d3ed878d6233ed303ce2fe0e1f4c0669712c097664e6a1509c6f787dcecd",
+  "notes": "A saved song whose file is no longer on the phone now says so and offers to download it again, instead of failing like a broken connection. Every deletion the app makes is now logged with its path and its reason, so a missing file can be traced.",
   "patches": []
 }
