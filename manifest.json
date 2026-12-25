@@ -1,9 +1,9 @@
 {
-  "versionCode": 51,
-  "versionName": "2.3.8",
-  "apk": "https://github.com/ahmedouaddi/mazicni/releases/download/v2.3.8/Mazicni-2.3.8-arm64.apk",
-  "apkSize": 6581547,
-  "sha256": "bdbab2848b0d4c44e2738b3af3b4701a6c0e958bd2d8a3ef1d82dd7927f3cd87",
-  "notes": "Play all inside a folder now stays inside that folder: it plays the folder's songs in the folder's order and leaves you on the folder screen, with one line saying which song is playing, instead of dropping you back among the loose songs in the library. A folder's songs are also listed in the order they arrived, which is the playlist's order.",
+  "versionCode": 52,
+  "versionName": "2.3.9",
+  "apk": "https://github.com/ahmedouaddi/mazicni/releases/download/v2.3.9/Mazicni-2.3.9-arm64.apk",
+  "apkSize": 6583347,
+  "sha256": "cb57f5e20579557f693cac6d3a5b1a4e7a1dc115a7668816dbb15e89f48ba634",
+  "notes": "The tab names no longer break in the middle of words: the bar scrolls sideways when the five do not fit, so Downloading is always one word. A playlist in Downloading can now be deleted from there, with a question that says the finished songs stay in the Library, and an item only offers the actions it can actually perform.",
   "patches": []
 }
