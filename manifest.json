@@ -1,9 +1,9 @@
 {
-  "versionCode": 52,
-  "versionName": "2.3.9",
-  "apk": "https://github.com/ahmedouaddi/mazicni/releases/download/v2.3.9/Mazicni-2.3.9-arm64.apk",
-  "apkSize": 6583347,
-  "sha256": "cb57f5e20579557f693cac6d3a5b1a4e7a1dc115a7668816dbb15e89f48ba634",
-  "notes": "The tab names no longer break in the middle of words: the bar scrolls sideways when the five do not fit, so Downloading is always one word. A playlist in Downloading can now be deleted from there, with a question that says the finished songs stay in the Library, and an item only offers the actions it can actually perform.",
+  "versionCode": 53,
+  "versionName": "2.4.0",
+  "apk": "https://github.com/ahmedouaddi/mazicni/releases/download/v2.4.0/Mazicni-2.4.0-arm64.apk",
+  "apkSize": 6585291,
+  "sha256": "a5c1ef79af92a4fd6e4db489fa5afc65cfb3c10f3444d66e00889e119f5aa2cf",
+  "notes": "The app now checks for updates when it opens and tells you what changed, with a switch in Settings to turn that off. The Downloading tab has a More button with Resume all and Stop all. The top bar menu is gone, since everything in it lives in Settings. Pressing play says playing straight away instead of preparing the audio. Actions use one set of words across every screen.",
   "patches": []
 }
