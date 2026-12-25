@@ -1,9 +1,9 @@
 {
-  "versionCode": 45,
-  "versionName": "2.3.2",
-  "apk": "https://github.com/ahmedouaddi/mazicni/releases/download/v2.3.2/Mazicni-2.3.2-arm64.apk",
-  "apkSize": 6571367,
-  "sha256": "920de09753ac7a3249df360db949eb8de313222c4a6e1e793fe23b4b0411511d",
-  "notes": "Closing the app now stops the music too, and Home keeps it playing. Every row states the size of what it holds, and a download states how much has arrived. The update prompt states a real size instead of zero.",
+  "versionCode": 46,
+  "versionName": "2.3.3",
+  "apk": "https://github.com/ahmedouaddi/mazicni/releases/download/v2.3.3/Mazicni-2.3.3-arm64.apk",
+  "apkSize": 6572783,
+  "sha256": "70ba698e5d6fbe766287c746c6b56bfc3c82e28b620a564e23ae20b37c01bb97",
+  "notes": "Switching tabs now always shows that tab's own contents, and a search you kept is still there when you come back. Download all on a playlist opens the Downloading tab with the folder in it, and says why if it cannot. The log is now a file that survives a crash and keeps the last hundred lines.",
   "patches": []
 }
