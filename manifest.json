@@ -1,8 +1,8 @@
 {
-  "versionCode": 40,
-  "versionName": "2.2.3",
-  "apk": "https://github.com/ahmedouaddi/mazicni/releases/download/v2.2.3/Mazicni-2.2.3-arm64.apk",
-  "sha256": "528c9a837efab1259530b499d935003368be4df01bb9417be8649a75796d09f7",
-  "notes": "Search results are kept when you leave the screen and come back, and each tab keeps its own place. Downloads fetch in chunks instead of one long read, and report their speed. One progress count across downloading and converting. A setting for how many songs download at once.",
+  "versionCode": 41,
+  "versionName": "2.2.4",
+  "apk": "https://github.com/ahmedouaddi/mazicni/releases/download/v2.2.4/Mazicni-2.2.4-arm64.apk",
+  "sha256": "781abc0795296ba670961c7163d9bf1dd9c3c67c2d2a453dc74f0f80311578a5",
+  "notes": "The best-quality stream is now actually chosen. A cached audio address is checked before it is used, so a song no longer fails with a refused stream after the address goes stale.",
   "patches": []
 }
