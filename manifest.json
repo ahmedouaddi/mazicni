@@ -1,9 +1,9 @@
 {
-  "versionCode": 46,
-  "versionName": "2.3.3",
-  "apk": "https://github.com/ahmedouaddi/mazicni/releases/download/v2.3.3/Mazicni-2.3.3-arm64.apk",
-  "apkSize": 6572783,
-  "sha256": "70ba698e5d6fbe766287c746c6b56bfc3c82e28b620a564e23ae20b37c01bb97",
-  "notes": "Switching tabs now always shows that tab's own contents, and a search you kept is still there when you come back. Download all on a playlist opens the Downloading tab with the folder in it, and says why if it cannot. The log is now a file that survives a crash and keeps the last hundred lines.",
+  "versionCode": 47,
+  "versionName": "2.3.4",
+  "apk": "https://github.com/ahmedouaddi/mazicni/releases/download/v2.3.4/Mazicni-2.3.4-arm64.apk",
+  "apkSize": 6572743,
+  "sha256": "9fe629facd4397a0dd0042179b0bce8b1728dc60eca5ea2b9bba11d6d21c9959",
+  "notes": "Pressing download on a playlist no longer closes the app: the question it asks before downloading had a number where it wanted text, and that is fixed. The download then starts and the folder appears in the Downloading tab. Numbers inside messages in Arabic were also missing in two places and are back.",
   "patches": []
 }
