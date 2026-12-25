@@ -1,9 +1,9 @@
 {
-  "versionCode": 58,
-  "versionName": "2.4.5",
-  "apk": "https://github.com/ahmedouaddi/mazicni/releases/download/v2.4.5/Mazicni-2.4.5-arm64.apk",
-  "apkSize": 6634091,
-  "sha256": "b042dcd3147ebdd6226c358cbe68318d5b21c8ac2cf03c4805bd87490a9d8af2",
-  "notes": "The startup sound plays now: it was being asked to play before it had loaded, so it was dropped in silence. The line that said ready, type a song also only appears on Home now, instead of sitting on every tab.",
+  "versionCode": 61,
+  "versionName": "2.4.8",
+  "apk": "https://github.com/ahmedouaddi/mazicni/releases/download/v2.4.8/Mazicni-2.4.8-arm64.apk",
+  "apkSize": 6695899,
+  "sha256": "1b92bbaa7c797dc8feae5edd9c3dd8f1582224df2dcffb1f6efc9c5dcb004e13",
+  "notes": "The app has its own sounds now, built from a piano and a music box: one when it opens, one when an update is available, one when a song finishes, one when a whole playlist finishes, and one for an error. Every sound waits until it has loaded before it plays, so none of them can go missing. Settings has a Sound events section where each one can be heard, switched off, or silenced with one master switch.",
   "patches": []
 }
