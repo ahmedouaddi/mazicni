@@ -1,9 +1,9 @@
 {
-  "versionCode": 64,
-  "versionName": "2.5.1",
-  "apk": "https://github.com/ahmedouaddi/mazicni/releases/download/v2.5.1/Mazicni-2.5.1-arm64.apk",
-  "apkSize": 6694331,
-  "sha256": "6f1fcb7a2bf01a5fd4418248e5c287009155d07062cb2212b559d99c47f52af7",
-  "notes": "Settings no longer has an up arrow at the top, since it is a tab like the others and you leave it by picking another tab. Sound events now sits right after General, and About stays last. The help text in About now describes the search as it actually works.",
+  "versionCode": 65,
+  "versionName": "2.5.2",
+  "apk": "https://github.com/ahmedouaddi/mazicni/releases/download/v2.5.2/Mazicni-2.5.2-arm64.apk",
+  "apkSize": 6705704,
+  "sha256": "97c5fe608f22dc782d2d38979b282d4d63f99422093f00ed66f849a4f9053441",
+  "notes": "Motion in the interface: the notice line fades instead of blinking, the player bar fades in and out, the tabs and the now playing pane rise into place, and buttons dip when you press them. All of it is silenced when the phone's remove animations setting is on. Appearance is in Settings, under General, with Follow the phone, Light and Dark. High contrast is in Settings, under General, white on black. The five tab icons are drawn as vector drawables that add no accessibility node, so TalkBack reads exactly what it read before.",
   "patches": []
 }
