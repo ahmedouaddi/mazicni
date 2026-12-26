@@ -1,9 +1,9 @@
 {
-  "versionCode": 69,
-  "versionName": "2.5.6",
-  "apk": "https://github.com/ahmedouaddi/mazicni/releases/download/v2.5.6/Mazicni-2.5.6-arm64.apk",
-  "apkSize": 6711488,
-  "sha256": "537d4994a04d3a1f3e77022e328ec3726201aae5589260a897089c633113751a",
-  "notes": "A song you choose inside a playlist now plays where you are. The playlist stays open, the row you picked says it is playing, and nothing throws you back to the results. A new button on that screen, Choose what to download, turns the songs into checkboxes so you can take only the ones you want and queue them in one go, with select all and cancel beside it. Closing the app from the main screen now takes it out of recents as well as stopping the music.",
+  "versionCode": 70,
+  "versionName": "2.5.7",
+  "apk": "https://github.com/ahmedouaddi/mazicni/releases/download/v2.5.7/Mazicni-2.5.7-arm64.apk",
+  "apkSize": 6731920,
+  "sha256": "5f37a12d167715ac56f8534c4b48417a56b3644d8baaaf50cc3c9741c9c99e32",
+  "notes": "The app opens with its logo and its own sound, drawn over the first screen while that screen is already there; a touch ends it and it never comes back until the app is opened fresh. The bottom of Settings now carries the maker's name. Nothing else changed.",
   "patches": []
 }
