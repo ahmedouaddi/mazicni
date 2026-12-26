@@ -1,9 +1,9 @@
 {
- "versionCode": 88,
- "versionName": "2.5.25",
- "apk": "https://github.com/ahmedouaddi/mazicni/releases/download/v2.5.25/Mazicni-2.5.25-arm64.apk",
- "apkSize": 6761604,
- "sha256": "b5c54f6e2223e2249a40a84e163c25cb576236ccfbbb520e9fdbd03c0f020125",
- "notes": "A press changes the song at once, always. If the next song is already loaded and playing silently, the two cross over; if it is not, it changes plainly with a quick fade instead of waiting.\nThe song that plays next is loaded as soon as a song starts, so the cross is the usual case rather than the lucky one.",
+ "versionCode": 89,
+ "versionName": "2.5.26",
+ "apk": "https://github.com/ahmedouaddi/mazicni/releases/download/v2.5.26/Mazicni-2.5.26-arm64.apk",
+ "apkSize": 6769032,
+ "sha256": "536bf818506f9b5ea4ff97a332b516f9df0c2cdca4de8a89dd7b522e1586c788",
+ "notes": "Recently played plays again: each entry finds its own file on the phone, so it plays offline without asking YouTube, and an entry with no file and no link any more says so instead of failing.\nThe Playing tab keeps its buttons in view, Play comes back to the song you left at the second it stopped, and Previous restarts the song past three seconds.\nThe time reads elapsed, the slider, the remaining time, then the total.",
  "patches": []
 }
