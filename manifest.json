@@ -1,9 +1,9 @@
 {
-  "versionCode": 71,
-  "versionName": "2.5.8",
-  "apk": "https://github.com/ahmedouaddi/mazicni/releases/download/v2.5.8/Mazicni-2.5.8-arm64.apk",
-  "apkSize": 6735616,
-  "sha256": "a05f1175ef47a248ee181356af61e3fe514b6ecefdbd8de2192cd75ecd7f9e23",
-  "notes": "Downloads resume. If a song breaks halfway through, the next attempt carries on from the byte where it stopped instead of starting again from zero, in the same run or after the app has been closed. A finished file is checked before it is kept, and the only time it starts again is when the server refuses to continue from where it was.",
+  "versionCode": 72,
+  "versionName": "2.5.9",
+  "apk": "https://github.com/ahmedouaddi/mazicni/releases/download/v2.5.9/Mazicni-2.5.9-arm64.apk",
+  "apkSize": 6738432,
+  "sha256": "bd8d90dcd087ba555004b23a204bb984cf06e43d5dc00ba8d24330583a323efd",
+  "notes": "A download no longer fails when the network drops. It keeps what it has, says it is waiting for the network, and carries on by itself when the network is back.\nThe launch sound starts with the card from one place, and the log says which reason stopped a sound if one does not play.\nA part left from an older build now says it has no note saying which stream it came from.",
   "patches": []
 }
