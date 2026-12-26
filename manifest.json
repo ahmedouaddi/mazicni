@@ -1,9 +1,9 @@
 {
-  "versionCode": 65,
-  "versionName": "2.5.2",
-  "apk": "https://github.com/ahmedouaddi/mazicni/releases/download/v2.5.2/Mazicni-2.5.2-arm64.apk",
-  "apkSize": 6705704,
-  "sha256": "97c5fe608f22dc782d2d38979b282d4d63f99422093f00ed66f849a4f9053441",
-  "notes": "Motion in the interface: the notice line fades instead of blinking, the player bar fades in and out, the tabs and the now playing pane rise into place, and buttons dip when you press them. All of it is silenced when the phone's remove animations setting is on. Appearance is in Settings, under General, with Follow the phone, Light and Dark. High contrast is in Settings, under General, white on black. The five tab icons are drawn as vector drawables that add no accessibility node, so TalkBack reads exactly what it read before.",
+  "versionCode": 67,
+  "versionName": "2.5.4",
+  "apk": "https://github.com/ahmedouaddi/mazicni/releases/download/v2.5.4/Mazicni-2.5.4-arm64.apk",
+  "apkSize": 6706548,
+  "sha256": "1bd2e640960ba6eb3ab5f375b600b74db7925e0bbf9c269f84fe3b85df1d4f83",
+  "notes": "Closing the app no longer crashes. The notification goes away when the last song ends, and stays put when a queued song takes over. The results list no longer redraws itself while a download runs, so the screen reader stays responsive under the finger, and a results row no longer carries a download percentage at all, because the Downloading tab is where that belongs.",
   "patches": []
 }
