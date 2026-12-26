@@ -1,9 +1,9 @@
 {
-  "versionCode": 76,
-  "versionName": "2.5.13",
-  "apk": "https://github.com/ahmedouaddi/mazicni/releases/download/v2.5.13/Mazicni-2.5.13-arm64.apk",
-  "apkSize": 6752372,
-  "sha256": "92fcc8790a5b7ddc233496d5e1f428b999e732731f37995440278c6d91db199d",
-  "notes": "The queue screen is called Next in Queue.",
+  "versionCode": 77,
+  "versionName": "2.5.14",
+  "apk": "https://github.com/ahmedouaddi/mazicni/releases/download/v2.5.14/Mazicni-2.5.14-arm64.apk",
+  "apkSize": 6752864,
+  "sha256": "15f842c62012e10a6bafc930ed61907bc397a34cbbf8431ac8c360f7786e28b6",
+  "notes": "Fade in and fade out work now, on play, on pause, and on the change of a song.\nA song you queued no longer gets taken by an end from a song that had already finished.\nThe fade out and back in setting is gone, because one player cannot overlap two songs.",
   "patches": []
 }
