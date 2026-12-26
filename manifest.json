@@ -1,9 +1,9 @@
 {
-  "versionCode": 75,
-  "versionName": "2.5.12",
-  "apk": "https://github.com/ahmedouaddi/mazicni/releases/download/v2.5.12/Mazicni-2.5.12-arm64.apk",
-  "apkSize": 6752348,
-  "sha256": "2f60c4c2ee67a0fef3b131e99d1d5c94087fdd847f82edc95a8dd85b44addb40",
-  "notes": "Queue in the Playing tab now asks where from: the Library, a YouTube search, or Recently played, and what you pick waits behind what is already queued.\nWhat is coming, next to it, shows the queue and what plays after it.",
+  "versionCode": 76,
+  "versionName": "2.5.13",
+  "apk": "https://github.com/ahmedouaddi/mazicni/releases/download/v2.5.13/Mazicni-2.5.13-arm64.apk",
+  "apkSize": 6752372,
+  "sha256": "92fcc8790a5b7ddc233496d5e1f428b999e732731f37995440278c6d91db199d",
+  "notes": "The queue screen is called Next in Queue.",
   "patches": []
 }
