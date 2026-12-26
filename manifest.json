@@ -1,9 +1,9 @@
 {
-  "versionCode": 82,
-  "versionName": "2.5.19",
-  "apk": "https://github.com/ahmedouaddi/mazicni/releases/download/v2.5.19/Mazicni-2.5.19-arm64.apk",
-  "apkSize": 6754652,
-  "sha256": "d38375d34e9bdd7e1cb6c9eb9fee3415d888a3e71c5ca5ccce4e09b40ad75159",
-  "notes": "Every song now gets what only the first one used to: the fade in, the next address fetched ahead, the sleep timer, the fade out and the cross fade.\nA change from one song to another crosses every time, not just the first time.\nThe start time in the log is measured from your press.",
+  "versionCode": 84,
+  "versionName": "2.5.21",
+  "apk": "https://github.com/ahmedouaddi/mazicni/releases/download/v2.5.21/Mazicni-2.5.21-arm64.apk",
+  "apkSize": 6757060,
+  "sha256": "e3f12cb20f9f4f501dd41d066c287118893922975708b4bf86e0aaff80bf8312",
+  "notes": "The storage block says what each number is now: what can be cleared, and what is a part-downloaded song kept so it can carry on.\nA kept part-downloaded song is a row in the Downloading tab, with what it holds and a way to throw it away.\nTab labels are never shrunk or cut any more; the bar scrolls when the six are wider than the phone.",
   "patches": []
 }
