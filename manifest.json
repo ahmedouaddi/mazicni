@@ -1,9 +1,9 @@
 {
-  "versionCode": 78,
-  "versionName": "2.5.15",
-  "apk": "https://github.com/ahmedouaddi/mazicni/releases/download/v2.5.15/Mazicni-2.5.15-arm64.apk",
-  "apkSize": 6753952,
-  "sha256": "4f5ccd828fc049abe572f647c759a07335a1e5a6597b2113b3a8c351e1bee82e",
-  "notes": "Cross fade is real now: the next song starts before this one ends, and they cross over the seconds you set.\nFade in and fade out still work on play, on pause, and on a plain change of song.",
+  "versionCode": 80,
+  "versionName": "2.5.17",
+  "apk": "https://github.com/ahmedouaddi/mazicni/releases/download/v2.5.17/Mazicni-2.5.17-arm64.apk",
+  "apkSize": 6753964,
+  "sha256": "3beac7e0e77b4537697e6fe4f139d4d19437233c4e4ce6ceda147ac22a8fc220",
+  "notes": "Cross fade now happens on every change of song: when one ends, on Next, on Previous, from a list, from the queue, and from the headset.\nA song starts sooner: 250 ms of audio is enough to begin, where it used to wait for two and a half seconds.\nThe log now says how many milliseconds it took to make a sound, for each way a song starts.",
   "patches": []
 }
