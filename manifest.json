@@ -1,9 +1,9 @@
 {
-  "versionCode": 80,
-  "versionName": "2.5.17",
-  "apk": "https://github.com/ahmedouaddi/mazicni/releases/download/v2.5.17/Mazicni-2.5.17-arm64.apk",
-  "apkSize": 6753964,
-  "sha256": "3beac7e0e77b4537697e6fe4f139d4d19437233c4e4ce6ceda147ac22a8fc220",
-  "notes": "Cross fade now happens on every change of song: when one ends, on Next, on Previous, from a list, from the queue, and from the headset.\nA song starts sooner: 250 ms of audio is enough to begin, where it used to wait for two and a half seconds.\nThe log now says how many milliseconds it took to make a sound, for each way a song starts.",
+  "versionCode": 81,
+  "versionName": "2.5.18",
+  "apk": "https://github.com/ahmedouaddi/mazicni/releases/download/v2.5.18/Mazicni-2.5.18-arm64.apk",
+  "apkSize": 6754392,
+  "sha256": "2eb12153d95d24405e41242e4dc13db1aa1f57b947006128c6422cb481997421",
+  "notes": "A rapid Next during a cross fade can no longer leave two fades fighting over the sound.\nA notification during a cross fade now ducks both songs, not only the new one.",
   "patches": []
 }
