@@ -1,9 +1,9 @@
 {
-  "versionCode": 72,
-  "versionName": "2.5.9",
-  "apk": "https://github.com/ahmedouaddi/mazicni/releases/download/v2.5.9/Mazicni-2.5.9-arm64.apk",
-  "apkSize": 6738432,
-  "sha256": "bd8d90dcd087ba555004b23a204bb984cf06e43d5dc00ba8d24330583a323efd",
-  "notes": "A download no longer fails when the network drops. It keeps what it has, says it is waiting for the network, and carries on by itself when the network is back.\nThe launch sound starts with the card from one place, and the log says which reason stopped a sound if one does not play.\nA part left from an older build now says it has no note saying which stream it came from.",
+  "versionCode": 73,
+  "versionName": "2.5.10",
+  "apk": "https://github.com/ahmedouaddi/mazicni/releases/download/v2.5.10/Mazicni-2.5.10-arm64.apk",
+  "apkSize": 6739792,
+  "sha256": "af2d12b26b192f5cbaa40e954b360618ab01541acf54eae5720655be24c4d85e",
+  "notes": "A headset or lock-screen play now carries on from where the song stopped, with no fresh address and no download.\nA tab press says one sentence, the tab first and then the count.\nThe launch card and its sound come with every start of the app.",
   "patches": []
 }
