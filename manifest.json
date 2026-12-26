@@ -1,9 +1,9 @@
 {
-  "versionCode": 84,
-  "versionName": "2.5.21",
-  "apk": "https://github.com/ahmedouaddi/mazicni/releases/download/v2.5.21/Mazicni-2.5.21-arm64.apk",
-  "apkSize": 6757060,
-  "sha256": "e3f12cb20f9f4f501dd41d066c287118893922975708b4bf86e0aaff80bf8312",
-  "notes": "The storage block says what each number is now: what can be cleared, and what is a part-downloaded song kept so it can carry on.\nA kept part-downloaded song is a row in the Downloading tab, with what it holds and a way to throw it away.\nTab labels are never shrunk or cut any more; the bar scrolls when the six are wider than the phone.",
+  "versionCode": 85,
+  "versionName": "2.5.22",
+  "apk": "https://github.com/ahmedouaddi/mazicni/releases/download/v2.5.22/Mazicni-2.5.22-arm64.apk",
+  "apkSize": 6757472,
+  "sha256": "5c62c52c874130f4e99126dfa565f22dc974cbf11afadcef61ca2c16465413a9",
+  "notes": "The tab labels shrink until the widest one fits, measured on the word as it is actually drawn, so nothing is cut.\nSix tabs on one row, no scrolling.",
   "patches": []
 }
