@@ -1,9 +1,9 @@
 {
-  "versionCode": 73,
-  "versionName": "2.5.10",
-  "apk": "https://github.com/ahmedouaddi/mazicni/releases/download/v2.5.10/Mazicni-2.5.10-arm64.apk",
-  "apkSize": 6739792,
-  "sha256": "af2d12b26b192f5cbaa40e954b360618ab01541acf54eae5720655be24c4d85e",
-  "notes": "A headset or lock-screen play now carries on from where the song stopped, with no fresh address and no download.\nA tab press says one sentence, the tab first and then the count.\nThe launch card and its sound come with every start of the app.",
+  "versionCode": 74,
+  "versionName": "2.5.11",
+  "apk": "https://github.com/ahmedouaddi/mazicni/releases/download/v2.5.11/Mazicni-2.5.11-arm64.apk",
+  "apkSize": 6747084,
+  "sha256": "05497e56c8fd22b89e38e14267290ae166e34278e5fc3faa2f75f2177112bcd4",
+  "notes": "A Playing tab: what is playing, what comes next and what came before, each with its length, the time so far, and the controls.\nQueue a song or a whole playlist from its actions, and what you queued plays when the current song ends.\nThe sleep timer sits in the Playing tab now.",
   "patches": []
 }
