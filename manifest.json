@@ -1,9 +1,9 @@
 {
-  "versionCode": 85,
-  "versionName": "2.5.22",
-  "apk": "https://github.com/ahmedouaddi/mazicni/releases/download/v2.5.22/Mazicni-2.5.22-arm64.apk",
-  "apkSize": 6757472,
-  "sha256": "5c62c52c874130f4e99126dfa565f22dc974cbf11afadcef61ca2c16465413a9",
-  "notes": "The tab labels shrink until the widest one fits, measured on the word as it is actually drawn, so nothing is cut.\nSix tabs on one row, no scrolling.",
+  "versionCode": 86,
+  "versionName": "2.5.23",
+  "apk": "https://github.com/ahmedouaddi/mazicni/releases/download/v2.5.23/Mazicni-2.5.23-arm64.apk",
+  "apkSize": 6761284,
+  "sha256": "ed54b544bf821aee9ab4986a96f859283c33d5a5b2590def741d9bba06bab20c",
+  "notes": "Cross fade rebuilt: the next song is loaded and playing silently before the change, so both songs are already sounding when they cross and nothing is opened at the moment you hear it.\nA saved song is now called the saved file in the log, not a link.",
   "patches": []
 }
