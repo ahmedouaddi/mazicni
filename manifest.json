@@ -1,9 +1,9 @@
 {
-  "versionCode": 67,
-  "versionName": "2.5.4",
-  "apk": "https://github.com/ahmedouaddi/mazicni/releases/download/v2.5.4/Mazicni-2.5.4-arm64.apk",
-  "apkSize": 6706548,
-  "sha256": "1bd2e640960ba6eb3ab5f375b600b74db7925e0bbf9c269f84fe3b85df1d4f83",
-  "notes": "Closing the app no longer crashes. The notification goes away when the last song ends, and stays put when a queued song takes over. The results list no longer redraws itself while a download runs, so the screen reader stays responsive under the finger, and a results row no longer carries a download percentage at all, because the Downloading tab is where that belongs.",
+  "versionCode": 69,
+  "versionName": "2.5.6",
+  "apk": "https://github.com/ahmedouaddi/mazicni/releases/download/v2.5.6/Mazicni-2.5.6-arm64.apk",
+  "apkSize": 6711488,
+  "sha256": "537d4994a04d3a1f3e77022e328ec3726201aae5589260a897089c633113751a",
+  "notes": "A song you choose inside a playlist now plays where you are. The playlist stays open, the row you picked says it is playing, and nothing throws you back to the results. A new button on that screen, Choose what to download, turns the songs into checkboxes so you can take only the ones you want and queue them in one go, with select all and cancel beside it. Closing the app from the main screen now takes it out of recents as well as stopping the music.",
   "patches": []
 }
