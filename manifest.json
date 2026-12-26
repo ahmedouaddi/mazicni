@@ -1,9 +1,9 @@
 {
- "versionCode": 90,
- "versionName": "2.5.27",
- "apk": "https://github.com/ahmedouaddi/mazicni/releases/download/v2.5.27/Mazicni-2.5.27-arm64.apk",
- "apkSize": 6769316,
- "sha256": "020aed314ade1359ca785714072d03cf6f170b67d4eba562b08d6de7246d5ada",
- "notes": "The app no longer closes when a song starts: the screen compared a time line against a value that did not exist yet. Nothing else changed.",
+ "versionCode": 91,
+ "versionName": "2.5.28",
+ "apk": "https://github.com/ahmedouaddi/mazicni/releases/download/v2.5.28/Mazicni-2.5.28-arm64.apk",
+ "apkSize": 6778464,
+ "sha256": "e155f852bc1f6665791bf6a724d2149d6b2561d5fe428492595fc905cbe1317b",
+ "notes": "Closing the app now closes it: downloads stop unless you switch on keeping them running, and the app makes no sound when it is not in front. The Downloading list no longer rebuilds under you, a playlist is one row with its songs inside it, and a refused song is retried and says why. Library can add a folder, and an audio file on the phone now offers Mazicni in Open With.",
  "patches": []
 }
