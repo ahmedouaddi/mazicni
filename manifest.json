@@ -1,9 +1,9 @@
 {
-  "versionCode": 74,
-  "versionName": "2.5.11",
-  "apk": "https://github.com/ahmedouaddi/mazicni/releases/download/v2.5.11/Mazicni-2.5.11-arm64.apk",
-  "apkSize": 6747084,
-  "sha256": "05497e56c8fd22b89e38e14267290ae166e34278e5fc3faa2f75f2177112bcd4",
-  "notes": "A Playing tab: what is playing, what comes next and what came before, each with its length, the time so far, and the controls.\nQueue a song or a whole playlist from its actions, and what you queued plays when the current song ends.\nThe sleep timer sits in the Playing tab now.",
+  "versionCode": 75,
+  "versionName": "2.5.12",
+  "apk": "https://github.com/ahmedouaddi/mazicni/releases/download/v2.5.12/Mazicni-2.5.12-arm64.apk",
+  "apkSize": 6752348,
+  "sha256": "2f60c4c2ee67a0fef3b131e99d1d5c94087fdd847f82edc95a8dd85b44addb40",
+  "notes": "Queue in the Playing tab now asks where from: the Library, a YouTube search, or Recently played, and what you pick waits behind what is already queued.\nWhat is coming, next to it, shows the queue and what plays after it.",
   "patches": []
 }
