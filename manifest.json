@@ -1,9 +1,9 @@
 {
-  "versionCode": 77,
-  "versionName": "2.5.14",
-  "apk": "https://github.com/ahmedouaddi/mazicni/releases/download/v2.5.14/Mazicni-2.5.14-arm64.apk",
-  "apkSize": 6752864,
-  "sha256": "15f842c62012e10a6bafc930ed61907bc397a34cbbf8431ac8c360f7786e28b6",
-  "notes": "Fade in and fade out work now, on play, on pause, and on the change of a song.\nA song you queued no longer gets taken by an end from a song that had already finished.\nThe fade out and back in setting is gone, because one player cannot overlap two songs.",
+  "versionCode": 78,
+  "versionName": "2.5.15",
+  "apk": "https://github.com/ahmedouaddi/mazicni/releases/download/v2.5.15/Mazicni-2.5.15-arm64.apk",
+  "apkSize": 6753952,
+  "sha256": "4f5ccd828fc049abe572f647c759a07335a1e5a6597b2113b3a8c351e1bee82e",
+  "notes": "Cross fade is real now: the next song starts before this one ends, and they cross over the seconds you set.\nFade in and fade out still work on play, on pause, and on a plain change of song.",
   "patches": []
 }
