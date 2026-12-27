@@ -1,9 +1,9 @@
 {
-"versionCode": 111,
-"versionName": "2.5.48",
-"apk": "https://github.com/ahmedouaddi/mazicni/releases/download/v2.5.48/Mazicni-2.5.48-arm64.apk",
-"apkSize": 6803424,
-"sha256": "8841e4054f3b38921ad7cd32b2a17f33f9e088fb4bdd4f586b75ee0c0c8f919f",
-"notes": "Search works. Stop really stops a playlist download, and a download you stopped says stopped instead of failed. The equalizer keeps working after every change of song. A song you already have inside a playlist folder plays from the phone instead of being streamed. Recently played has More options: three dropdowns, Source, Period and Order, and each one says its own name with the value it is on, so you hear the whole sentence. The periods are Any time, Today, This week, This month, Last month and Older than last month, and each one starts where the one before it ends. Changing a filter says the new setting and how many rows are left, and an empty list says whether you have played nothing or the filters hid it. Find it again is back on a row that has nothing behind it.",
+"versionCode": 112,
+"versionName": "2.5.49",
+"apk": "https://github.com/ahmedouaddi/mazicni/releases/download/v2.5.49/Mazicni-2.5.49-arm64.apk",
+"apkSize": 6816176,
+"sha256": "3d021d86ee7197d5151ff0c4b6b46c9efa833cee540ebe7e3c1840c5d0e87743",
+"notes": "Search works. Stop really stops a playlist download, and a download you stopped says stopped instead of failed. The equalizer keeps working after every change of song. A song you already have inside a playlist folder plays from the phone instead of being streamed. Recently played has More options: three dropdowns, Source, Period and Order, and each one says its own name with the value it is on. Background downloading now really works: a download carries on with the app closed, and what finished while you were away comes back in Downloads as its own row, with the folder it went into. A download that finishes while you watch says finished and offers Dismiss only. The switch for it lives in the Downloading section with a line that says what happens either way. Back twice leaves the app in recents and lets the music play on. Find it again is back on a row that has nothing behind it.",
 "patches": []
 }
