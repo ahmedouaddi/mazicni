@@ -1,9 +1,9 @@
 {
- "versionCode": 91,
- "versionName": "2.5.28",
- "apk": "https://github.com/ahmedouaddi/mazicni/releases/download/v2.5.28/Mazicni-2.5.28-arm64.apk",
- "apkSize": 6778464,
- "sha256": "e155f852bc1f6665791bf6a724d2149d6b2561d5fe428492595fc905cbe1317b",
- "notes": "Closing the app now closes it: downloads stop unless you switch on keeping them running, and the app makes no sound when it is not in front. The Downloading list no longer rebuilds under you, a playlist is one row with its songs inside it, and a refused song is retried and says why. Library can add a folder, and an audio file on the phone now offers Mazicni in Open With.",
+ "versionCode": 92,
+ "versionName": "2.5.29",
+ "apk": "https://github.com/ahmedouaddi/mazicni/releases/download/v2.5.29/Mazicni-2.5.29-arm64.apk",
+ "apkSize": 6778476,
+ "sha256": "8eecc9c018a9b787f512ec50f5cfcd328220e3d6ca4730cc7884a4fa419de97b",
+ "notes": "The start sound plays again when you open the app. A song that is a file on the phone is no longer called a link in the log.",
  "patches": []
 }
