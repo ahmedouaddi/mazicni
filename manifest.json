@@ -1,9 +1,9 @@
 {
- "versionCode": 93,
- "versionName": "2.5.30",
- "apk": "https://github.com/ahmedouaddi/mazicni/releases/download/v2.5.30/Mazicni-2.5.30-arm64.apk",
- "apkSize": 6778832,
- "sha256": "1be015fb9734a8725394acac4c48505365288e0b34568a1d7b4de15ae4fff71a",
- "notes": "Autoplay takes the song that is already loaded and waiting instead of building it a second time, so the cross finishes and the next song starts where it should. A song's time is no longer reported before it has made a sound.",
+ "versionCode": 94,
+ "versionName": "2.5.31",
+ "apk": "https://github.com/ahmedouaddi/mazicni/releases/download/v2.5.31/Mazicni-2.5.31-arm64.apk",
+ "apkSize": 6779988,
+ "sha256": "549b0b9d1dc8cf1f84d448454c64e4ebe0c760bc4b4d33bbd02ccc98a55fc770",
+ "notes": "The fade plays once per song instead of starting again and again. A song's time is only reported for the song it belongs to. Playback settings has skip silent parts.",
  "patches": []
 }
