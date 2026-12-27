@@ -1,9 +1,9 @@
 {
- "versionCode": 96,
- "versionName": "2.5.33",
- "apk": "https://github.com/ahmedouaddi/mazicni/releases/download/v2.5.33/Mazicni-2.5.33-arm64.apk",
- "apkSize": 6789636,
- "sha256": "eed38ca527354abb02923529415e656606faace345eba0aa43ce3da80e3b3c78",
- "notes": "The Library and the search results no longer rebuild under you: a row that only changed its text is rewritten where it stands, so the row you are on stays where it is.",
+ "versionCode": 98,
+ "versionName": "2.5.35",
+ "apk": "https://github.com/ahmedouaddi/mazicni/releases/download/v2.5.35/Mazicni-2.5.35-arm64.apk",
+ "apkSize": 6795616,
+ "sha256": "fc57f44186eaba9619d2d4a3cf137595a621967f0971a9c8d58aabfda3a7ad9e",
+ "notes": "A song played from a folder you added now comes back from Recently played, because the app keeps the address the phone gave the file. If a file is gone it says so and offers to play the song from YouTube or download it again. Stop really stops a download, and closing the app does too. A failure now says its own reason instead of Something went wrong. Properties shows the path and the link, and Copy link is there for a saved song.",
  "patches": []
 }
