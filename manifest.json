@@ -1,9 +1,9 @@
 {
- "versionCode": 95,
- "versionName": "2.5.32",
- "apk": "https://github.com/ahmedouaddi/mazicni/releases/download/v2.5.32/Mazicni-2.5.32-arm64.apk",
- "apkSize": 6789012,
- "sha256": "f1332e2870e626775d69bafd52aa34768b2a4ee56ff5b594dc39b4d32073d836",
- "notes": "A song keeps its own source now: the link for a YouTube song, the full path for a file on the phone, so a saved song plays from its path with nothing else needed. Recently played keeps the day and time, and has choosers for the order and the period. A row with nothing to play says so and offers to find the song again. Properties on a song or a playlist says what it is. Your last search is still there when you come back.",
+ "versionCode": 96,
+ "versionName": "2.5.33",
+ "apk": "https://github.com/ahmedouaddi/mazicni/releases/download/v2.5.33/Mazicni-2.5.33-arm64.apk",
+ "apkSize": 6789636,
+ "sha256": "eed38ca527354abb02923529415e656606faace345eba0aa43ce3da80e3b3c78",
+ "notes": "The Library and the search results no longer rebuild under you: a row that only changed its text is rewritten where it stands, so the row you are on stays where it is.",
  "patches": []
 }
