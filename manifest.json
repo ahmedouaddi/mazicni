@@ -1,9 +1,9 @@
 {
- "versionCode": 98,
- "versionName": "2.5.35",
- "apk": "https://github.com/ahmedouaddi/mazicni/releases/download/v2.5.35/Mazicni-2.5.35-arm64.apk",
- "apkSize": 6795616,
- "sha256": "fc57f44186eaba9619d2d4a3cf137595a621967f0971a9c8d58aabfda3a7ad9e",
- "notes": "A song played from a folder you added now comes back from Recently played, because the app keeps the address the phone gave the file. If a file is gone it says so and offers to play the song from YouTube or download it again. Stop really stops a download, and closing the app does too. A failure now says its own reason instead of Something went wrong. Properties shows the path and the link, and Copy link is there for a saved song.",
+ "versionCode": 103,
+ "versionName": "2.5.40",
+ "apk": "https://github.com/ahmedouaddi/mazicni/releases/download/v2.5.40/Mazicni-2.5.40-arm64.apk",
+ "apkSize": 6800180,
+ "sha256": "b02b6d2546053487e580860c988942e5814f6da24f2d1c8435ace89fabdb7093",
+ "notes": "Search works. Stop really stops a playlist download, and a download you stopped says stopped instead of failed. The equalizer keeps working after every change of song. A song you already have inside a playlist folder plays from the phone instead of being streamed. Recently played has More options: where it came from, the period, the order, clear what you are looking at, and clear the rows that cannot play. Changing a filter tells you the new setting and how many rows are left. Find it again is back on a row that has nothing behind it.",
  "patches": []
 }
