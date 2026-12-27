@@ -1,9 +1,9 @@
 {
-"versionCode": 108,
-"versionName": "2.5.45",
-"apk": "https://github.com/ahmedouaddi/mazicni/releases/download/v2.5.45/Mazicni-2.5.45-arm64.apk",
-"apkSize": 6803368,
-"sha256": "5401a00bf7e08109f5e03558a4592d6c91190da0e3939d89da6e17d0bdc81f1e",
-"notes": "Search works. Stop really stops a playlist download, and a download you stopped says stopped instead of failed. The equalizer keeps working after every change of song. A song you already have inside a playlist folder plays from the phone instead of being streamed. Recently played has More options: three dropdowns, Source, Time and Order, and each one reads every choice before you pick, with clear what you are looking at and clear the rows that cannot play. Changing a filter says the new setting and how many rows are left, and an empty list says whether you have played nothing or the filters hid it. Find it again is back on a row that has nothing behind it.",
-"patches": []
+ "versionCode": 108,
+ "versionName": "2.5.45",
+ "apk": "https://github.com/ahmedouaddi/mazicni/releases/download/v2.5.45/Mazicni-2.5.45-arm64.apk",
+ "apkSize": 6803368,
+ "sha256": "5401a00bf7e08109f5e03558a4592d6c91190da0e3939d89da6e17d0bdc81f1e",
+ "notes": "Search works. Stop really stops a playlist download, and a download you stopped says stopped instead of failed. The equalizer keeps working after every change of song. A song you already have inside a playlist folder plays from the phone instead of being streamed. Recently played has More options: three dropdowns, Source, Time and Order, and each one reads every choice before you pick, with clear what you are looking at and clear the rows that cannot play. Changing a filter says the new setting and how many rows are left, and an empty list says whether you have played nothing or the filters hid it. Find it again is back on a row that has nothing behind it.",
+ "patches": []
 }
