@@ -1,9 +1,9 @@
 {
- "versionCode": 103,
- "versionName": "2.5.40",
- "apk": "https://github.com/ahmedouaddi/mazicni/releases/download/v2.5.40/Mazicni-2.5.40-arm64.apk",
- "apkSize": 6800180,
- "sha256": "b02b6d2546053487e580860c988942e5814f6da24f2d1c8435ace89fabdb7093",
- "notes": "Search works. Stop really stops a playlist download, and a download you stopped says stopped instead of failed. The equalizer keeps working after every change of song. A song you already have inside a playlist folder plays from the phone instead of being streamed. Recently played has More options: where it came from, the period, the order, clear what you are looking at, and clear the rows that cannot play. Changing a filter tells you the new setting and how many rows are left. Find it again is back on a row that has nothing behind it.",
+ "versionCode": 106,
+ "versionName": "2.5.43",
+ "apk": "https://github.com/ahmedouaddi/mazicni/releases/download/v2.5.43/Mazicni-2.5.43-arm64.apk",
+ "apkSize": 6803280,
+ "sha256": "9d49b945ca291140205bfa9da8526c838bfd1caf150ceef703713b40e5634508",
+ "notes": "Search works. Stop really stops a playlist download, and a download you stopped says stopped instead of failed. The equalizer keeps working after every change of song. A song you already have inside a playlist folder plays from the phone instead of being streamed. Recently played has More options: three dropdowns, where it came from, the period and the order, each one reads every choice before you pick, with clear what you are looking at and clear the rows that cannot play. Changing a filter tells you the new setting and how many rows are left, and an empty list says whether you have played nothing or the filters hid it. Find it again is back on a row that has nothing behind it.",
  "patches": []
 }
