@@ -1,9 +1,9 @@
 {
-"versionCode": 115,
-"versionName": "2.5.52",
-"apk": "https://github.com/ahmedouaddi/mazicni/releases/download/v2.5.52/Mazicni-2.5.52-arm64.apk",
-"apkSize": 6826316,
-"sha256": "258a974b63ff8a7bd546737a3f9a904363970b294e6f9ad86177f025e0e09f49",
-"notes": "Search works. Stop really stops a playlist download, and a download you stopped says stopped instead of failed. The equalizer keeps working after every change of song. A song you already have inside a playlist folder plays from the phone instead of being streamed. Recently played has More options: three dropdowns, Source, Period and Order, and each one says its own name with the value it is on. Background downloading works: a download carries on with the app closed, and what finished while you were away comes back in Downloads as its own row with the folder it went into. A download you stop keeps its link with it, and Resume carries on from the bytes already on the phone. The Next button in the playing notification is live when there is a song after the one playing, and it follows the queue the moment you change it. Back twice leaves the app in recents and lets the music play on. Find it again is back on a row that has nothing behind it.",
+"versionCode": 116,
+"versionName": "2.5.53",
+"apk": "https://github.com/ahmedouaddi/mazicni/releases/download/v2.5.53/Mazicni-2.5.53-arm64.apk",
+"apkSize": 6826672,
+"sha256": "64064ff9518089cda3aaf3ec6ec3b3079939501363e416ee962a5a66b0fbb4d4",
+"notes": "Search works. Stop really stops a playlist download, and a download you stopped says stopped instead of failed. The equalizer keeps working after every change of song. A song you already have inside a playlist folder plays from the phone instead of being streamed. Recently played has More options: three dropdowns, Source, Period and Order, and each one says its own name with the value it is on. Background downloading works: a download carries on with the app closed, and what finished while you were away comes back in Downloads as its own row with the folder it went into. A download you stop keeps its link with it, and Resume carries on from the bytes already on the phone. The Next button in the playing notification is live when there is a song after the one playing. Closing the app by hand leaves the notification playing, keeps the app in recents, and opens clean next time with no search kept. Find it again is back on a row that has nothing behind it.",
 "patches": []
 }
