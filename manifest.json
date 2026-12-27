@@ -1,9 +1,9 @@
 {
-"versionCode": 112,
-"versionName": "2.5.49",
-"apk": "https://github.com/ahmedouaddi/mazicni/releases/download/v2.5.49/Mazicni-2.5.49-arm64.apk",
-"apkSize": 6816176,
-"sha256": "3d021d86ee7197d5151ff0c4b6b46c9efa833cee540ebe7e3c1840c5d0e87743",
-"notes": "Search works. Stop really stops a playlist download, and a download you stopped says stopped instead of failed. The equalizer keeps working after every change of song. A song you already have inside a playlist folder plays from the phone instead of being streamed. Recently played has More options: three dropdowns, Source, Period and Order, and each one says its own name with the value it is on. Background downloading now really works: a download carries on with the app closed, and what finished while you were away comes back in Downloads as its own row, with the folder it went into. A download that finishes while you watch says finished and offers Dismiss only. The switch for it lives in the Downloading section with a line that says what happens either way. Back twice leaves the app in recents and lets the music play on. Find it again is back on a row that has nothing behind it.",
+"versionCode": 114,
+"versionName": "2.5.51",
+"apk": "https://github.com/ahmedouaddi/mazicni/releases/download/v2.5.51/Mazicni-2.5.51-arm64.apk",
+"apkSize": 6825012,
+"sha256": "53196e352a96ad5f38aaa895ea9fa6c202b849f431c5f71b02a401783474d8de",
+"notes": "Search works. Stop really stops a playlist download, and a download you stopped says stopped instead of failed. The equalizer keeps working after every change of song. A song you already have inside a playlist folder plays from the phone instead of being streamed. Recently played has More options: three dropdowns, Source, Period and Order, and each one says its own name with the value it is on. Background downloading works: a download carries on with the app closed, and what finished while you were away comes back in Downloads as its own row with the folder it went into. A download you stop keeps its link with it, and Resume carries on from the bytes already on the phone. Back twice leaves the app in recents and lets the music play on. Find it again is back on a row that has nothing behind it.",
 "patches": []
 }
