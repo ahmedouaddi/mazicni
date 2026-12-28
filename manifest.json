@@ -1,9 +1,9 @@
 {
-"versionCode": 116,
-"versionName": "2.5.53",
-"apk": "https://github.com/ahmedouaddi/mazicni/releases/download/v2.5.53/Mazicni-2.5.53-arm64.apk",
-"apkSize": 6826672,
-"sha256": "64064ff9518089cda3aaf3ec6ec3b3079939501363e416ee962a5a66b0fbb4d4",
-"notes": "Search works. Stop really stops a playlist download, and a download you stopped says stopped instead of failed. The equalizer keeps working after every change of song. A song you already have inside a playlist folder plays from the phone instead of being streamed. Recently played has More options: three dropdowns, Source, Period and Order, and each one says its own name with the value it is on. Background downloading works: a download carries on with the app closed, and what finished while you were away comes back in Downloads as its own row with the folder it went into. A download you stop keeps its link with it, and Resume carries on from the bytes already on the phone. The Next button in the playing notification is live when there is a song after the one playing. Closing the app by hand leaves the notification playing, keeps the app in recents, and opens clean next time with no search kept. Find it again is back on a row that has nothing behind it.",
+"versionCode": 118,
+"versionName": "2.5.55",
+"apk": "https://github.com/ahmedouaddi/mazicni/releases/download/v2.5.55/Mazicni-2.5.55-arm64.apk",
+"apkSize": 6830080,
+"sha256": "5406072382e2f3d9d9141a8ceca2ee795e3ae8ac6d44b8e5b070d5beff790b29",
+"notes": "استكمال آخر ملف من الموضع اللي وقف عنده بالثانية، وإعداد في شاشة التشغيل يحفظ الموضع في كل أغنية ويقدر يوقفه. الدخول للتطبيق ما بيفتحش أي تاب لوحده، وتاب Play ما بيعرضش آخر ملف بعد الإغلاق بالباك مرتين لحد ما تدوس تشغيل. إصلاح: الأغنية الجاية كانت بتبدأ من نصّها وقت التحويل، والمحرك التاني كان بيخلّص الأغنية وهو مستني، والشاشة كانت بتنطق Paused لوحدها أول ما تتفتح.",
 "patches": []
 }
