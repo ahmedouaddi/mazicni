@@ -1,9 +1,9 @@
 {
-"versionCode": 118,
-"versionName": "2.5.55",
-"apk": "https://github.com/ahmedouaddi/mazicni/releases/download/v2.5.55/Mazicni-2.5.55-arm64.apk",
-"apkSize": 6830080,
-"sha256": "5406072382e2f3d9d9141a8ceca2ee795e3ae8ac6d44b8e5b070d5beff790b29",
-"notes": "استكمال آخر ملف من الموضع اللي وقف عنده بالثانية، وإعداد في شاشة التشغيل يحفظ الموضع في كل أغنية ويقدر يوقفه. الدخول للتطبيق ما بيفتحش أي تاب لوحده، وتاب Play ما بيعرضش آخر ملف بعد الإغلاق بالباك مرتين لحد ما تدوس تشغيل. إصلاح: الأغنية الجاية كانت بتبدأ من نصّها وقت التحويل، والمحرك التاني كان بيخلّص الأغنية وهو مستني، والشاشة كانت بتنطق Paused لوحدها أول ما تتفتح.",
+"versionCode": 125,
+"versionName": "2.5.62",
+"apk": "https://github.com/ahmedouaddi/mazicni/releases/download/v2.5.62/Mazicni-2.5.62-arm64.apk",
+"apkSize": 6832844,
+"sha256": "70c49b904f806951d5f826b1eff64b7a0f2c821c8aa2559f26e8fda6b11b23e6",
+"notes": "Repeat now has three modes that work as you defined: on repeats the song until Next, once repeats it a single time then moves on, off does not repeat. The next song is decided by the same rule the crossfade uses, so they cannot disagree. Playback position is kept per song and can be switched off in the playback screen. A YouTube audio address is checked before it is used, so a refused address is replaced instead of stalling playback.",
 "patches": []
 }
