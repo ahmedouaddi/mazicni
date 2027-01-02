@@ -1,11 +1,11 @@
 {
-"versionCode": 127,
-"versionName": "2.5.64",
-"apk": "https://github.com/ahmedouaddi/mazicni/releases/download/v2.5.64/Mazicni-2.5.64-arm64.apk",
-"apkSize": 6836588,
-"sha256": "54d4cc00b5bc2dde01997e8beb059436f5d78df10b72209c28c94a16786da4be",
-"notes": "Download now sits in the Playing tab: with a song playing from YouTube, one press there saves it without going back to the results, into the same folder and with the same name as a download from the list. The tone that says a download is done now actually plays on the path you use, and it is a new short two-note chime instead of the old note. Updates now arrive as a small change where one is offered for the version you have: it is applied to the copy on your phone, checked against the published file and against its signature, and the whole file is downloaded only when that check does not pass.",
+"versionCode": 128,
+"versionName": "2.5.65",
+"apk": "https://github.com/ahmedouaddi/mazicni/releases/download/v2.5.65/Mazicni-2.5.65-arm64.apk",
+"apkSize": 6838208,
+"sha256": "f6fcecaba8f50d781100360906feab7d33cb51a1422e5c6eff25c8e07e84ed4f",
+"notes": "A finished download now takes its own row out of the Downloading list, a moment after it says it is saved and where, so there is no Dismiss to press. A row can no longer be resumed after it has finished: that was the row keeping the Resume it had while it was stopped, and it is fixed. A resume or retry on something already on the phone now says so instead of fetching it again and announcing it twice. The doubled sentence on opening is gone: one change is said once. The tab line is written after the screen has settled, so it can no longer say two opposite things at once, and two lines that claimed more than they could prove were reworded.",
 "patches": [
-{"fromVersionCode": 126, "url": "https://github.com/ahmedouaddi/mazicni/releases/download/v2.5.64/patch-2.5.63-to-2.5.64.bin", "size": 5857055, "sha256": "b8ce18c9808a7365977734f74bbda8963cdf1583289d27d34d2b305179bfcd93"}
+{"fromVersionCode": 127, "url": "https://github.com/ahmedouaddi/mazicni/releases/download/v2.5.65/patch-2.5.64-to-2.5.65.bin", "size": 5956423, "sha256": "ffa19acbbb66604467080c1b640e56249d3fa5246afa28551893b5b17ab39fd6"}
 ]
 }
